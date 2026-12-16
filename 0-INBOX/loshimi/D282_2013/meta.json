@@ -1,0 +1,13 @@
+{
+  "source": "0-INBOX/raw-data/D282/D282_2013_json.txt",
+  "raw_sha256": "3f5aec3c6ae3f04500e2e97249455e67c6c8e9e652181304f3a71536409f5356",
+  "raw_chars": 5424,
+  "genre": "commentary",
+  "normalized": true,
+  "normalizer": "botok_rs.normalize_corpus",
+  "botok_rs_version": "0.2.0",
+  "strip_control": true,
+  "segmented_source": "0-INBOX/loshimi/D282_2013/source.normalized.txt",
+  "normalized_sha256": "89b71f15faa3b34f279f7afca74ffd94ebb179b0cf3765a4aca98ae3ea6e0c4b",
+  "normalized_chars": 5369
+}

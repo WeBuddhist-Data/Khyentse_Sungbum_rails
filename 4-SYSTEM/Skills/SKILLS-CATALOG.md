@@ -190,6 +190,12 @@ Adds block IDs so every verse, prose block and heading can be cited and transclu
 Inserts root-verse transclusion links into a commentary or a second version of the root text, placing each one where the verse becomes relevant: before a whole segment (never inside one), after a heading (never before one), full vault-relative path, one blank line on each side.
 → [`transclusion/SKILL.md`](transclusion/SKILL.md)
 
+### `loshimi-prose-segmentation` **[exists]**
+**Purpose:** Normalises a Tibetan prose text with botok-rs `normalize_corpus`, then segments it into translation units for the Loshimi translation studio, following the Annotator Specification v1.0 (one step, statement or sentence per segment; verse by stanza; titles, headings, outlines, mantras, colophons on their own).
+**Inputs:** A Tibetan source file (`.txt`, or `.md` with `--body-only`), a text ID, and the genre (instruction, commentary, narrative, letter, catalogue).
+**Outputs:** `0-INBOX/loshimi/<text-id>/source.normalized.txt` and `segments.json` (a JSON list of exact substrings of the normalised text, with optional notes) and `segments.md` (the final segmented file: one segment per paragraph, separated by two line breaks), plus the draft, review ops and check reports in the same folder.
+→ [`loshimi-prose-segmentation/SKILL.md`](loshimi-prose-segmentation/SKILL.md)
+
 ---
 
 ## 5. Metadata and frontmatter

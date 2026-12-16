@@ -1,0 +1,14 @@
+[
+  {"op": "note", "id": "s0002", "note": "opens with an orphan ྃ༔: what is left of the page opening ༁ྃ༔ after normalize_corpus removed ༁; a page mark, not part of the homage"},
+  {"op": "note", "id": "s0010", "note": "contains the page mark ྃ༔ (remnant of ༁ྃ༔) between the two clauses; not text to translate"},
+  {"op": "note", "id": "s0037", "note": "the page mark ྃ༔ (remnant of ༁ྃ༔) falls inside the word མ་ཁྱབ་པ; read across it"},
+  {"op": "note", "id": "s0058", "note": "the page mark ྃ༔ (remnant of ༁ྃ༔) falls inside the word མི་སྟོངས; read across it"},
+  {"op": "note", "id": "s0071", "note": "ends with the page mark ྃ༔ (remnant of ༁ྃ༔); not text to translate"},
+  {"op": "note", "id": "s0008", "note": "ཞེས་པས carries the tantra citation straight into its gloss; the citation is kept as the previous segment and the gloss as this one (provisional §5.3)"},
+  {"op": "note", "id": "s0052", "note": "long sentence, no sensible split"},
+  {"op": "note", "id": "s0055", "note": "topic line without an ordinal ('the method for purifying one's own mind-stream') introducing the practice steps; set apart like a heading — confirm"},
+  {"op": "note", "id": "s0070", "note": "terma seal (samaya, gya gya gya) closing the text, followed by the colophon"},
+  {"op": "split", "id": "s0055", "after": "རང་རྒྱུད་དག་པའི་ཐབས་ལ༔"},
+  {"op": "split", "id": "s0057", "after": "ཁྲེས་སེ་བོར༔"},
+  {"op": "split", "id": "s0070", "after": "རྒྱ་རྒྱ་རྒྱ༔"}
+]

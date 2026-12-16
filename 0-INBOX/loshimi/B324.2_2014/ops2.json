@@ -1,0 +1,14 @@
+[
+ {"op": "note", "id": "s0001a", "note": "the file opens with no title, directly on a point about the number of kāyas: scholastic study notes on tenets, possibly an excerpt of a larger set"},
+ {"op": "note", "id": "s0006", "note": "a two-line citation with no introduction; ཞེས་པས in the next segment carries it into its explanation, which is kept as its own segment (provisional §5.3)"},
+ {"op": "note", "id": "s0007b", "note": "ཕྱིན་ཅིམ་ལོག་པ is probably ཕྱིན་ཅི་མ་ལོག་པ; spelling left as in the source"},
+ {"op": "note", "id": "s0016b", "note": "མེད་འབྲས་གཉིས་པ may be an error for ཚད་འབྲས་གཉིས་པ (cf. ཚད་འབྲས་བཞི་པ below); left as in the source"},
+ {"op": "note", "id": "s0017b", "note": "opens the argument that reasoning-following Sautrāntikas are Mahāyāna; its reasons run on through the next four segments, one reason per segment"},
+ {"op": "note", "id": "s0021", "note": "the citation is kept with its closing ཅེས, which also announces the two kinds of freedom from desire treated in the next two segments"},
+ {"op": "note", "id": "s0025a", "note": "སྒྲ་པ་ཤིན་རིན་པས is unclear (a name, or corrupt); left as in the source"},
+ {"op": "note", "id": "s0027b", "note": "ends with དེ་གཙོ་བོ་ཡིན་ཏེ ('that is the main one'), a comment on the ground-level difference just cited; kept with the citation"},
+ {"op": "note", "id": "s0029bb", "note": "the quoted line closed by ཞེས་སོ has no introduction; kept with the statement before it"},
+ {"op": "note", "id": "s0031ba", "note": "topic line introducing why the names Prāsaṅgika / Svātantrika are given; set apart like a heading — confirm"},
+ {"op": "note", "id": "s0031bb", "note": "cut after the conjunctive ཅིང; the sentence runs on into the next segment (no better boundary)"},
+ {"op": "note", "id": "s0045b", "note": "ends with the section mark ༈ །།, which would open a following note; the file ends here"}
+]
