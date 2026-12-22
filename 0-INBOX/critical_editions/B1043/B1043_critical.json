@@ -1,0 +1,5997 @@
+{
+ "stamp": {
+  "bocritic": "0.0.1+ad36411e2147147606ac02bde1bc52a95a19fee4",
+  "boortho": "0.0.1+3c9c8e6601803125aebf91c2690855067bc599b8",
+  "taxonomy": "4",
+  "models": []
+ },
+ "sigla": [
+  "tsadra",
+  "1977_OCR",
+  "2014_json",
+  "2020_json"
+ ],
+ "base": 0,
+ "families": [
+  [
+   "tsadra"
+  ],
+  [
+   "1977_OCR",
+   "2014_json"
+  ],
+  [
+   "2020_json"
+  ]
+ ],
+ "text": "གསོ་དཔྱད་ཡན་ལག་བཞི་པ་ལས་བཏུས་པའི་རྩ་གནད་ཀྱི་གདམས་པ་ལས།  དོན་སྣོད་གང་གི་རྩ་གང་ན་གནས་བསྟན་པ་ནི།  མདུན་གྱི་སྐྲ་མཚམས་ནས་གྱེན་དུ་སོར་བཞི་བཅལ་བ་ནས་འཚོགས་མའི་གསང་ཞེས་བྱ་སྟེ་བད་མཁྲིས་འདོམས་པའི་རྩ་ཡིན།  ལྟག་ཟུར་གཡས་གཡོན་གཉིས་ནས་མར་ལ་འཕར་རྩ་ཟུང་ནི་ལྟག་རྩ་ནག་པོ་ཞེས་བྱ་སྟེ་མཁལ་མའི་རྩ་ཡིན།  ཟ་འགྲམ་གཡས་གཡོན་གཉིས་ན་འཕྲེད་ཀྱི་འཁྱུག་རྩ་འཕར་བ་གཉིས་བད་ཀན་གྱི་རྩ་རིང་ཞེས་བྱ་སྟེ་བད་མཁྲིས་འདོམས་པའི་རྩ་ཡིན།  མིག་ཟུར་གཡས་གཡོན་གཉིས་ནས་གྱེན་དུ་རྒྱུ་བའི་རྩ་ནི་མིག་རྩ་འགྲེང་བུ་ཞེས་བྱ་སྟེ་མཆིན་པའི་རྩ་ཡིན།  དཔྲལ་བའི་དཀྱིལ་དྲང་པོར་གྱེན་དུ་རྒྱུ་བའི་རྩ་ནི་དུང་རྩ་ཞེས་བྱ་སྟེ་གློ་རྩ་ཡིན།  མིག་གི་ནང་ཟུར་ཁུག་གཉིས་ན་མིག་གི་རྩེའུ་ཆུང་གཉིས་གནས་ཏེ་མཆིན་པའི་རྩའོ།  །དེ་ཁུག་པར་སོང་བའི་སྣ་རྩེའང་མཆིན་རྩའོ།  །སྣ་བུག་གཉིས་ཀྱི་ཕུགས་སུ་རྔུལ་རྩ་ནག་པོ་ཞེས་བྱ་སྟེ་དོན་སྣོད་ཐམས་ཅད་འདུས་པའི་རྩའོ།  །ལྕེ་ཡི་འོག་ན་གནས་པའི་རྩ་ནི་ར་མ་ལུག་ཅེས་བྱ་སྟེ་མཆིན་པའི་རྩའོ།  །མ་མཆུ་ལ་གནས་པའི་འཕར་རྩ་ནི་མཚེར་པའི་རྩའོ།  །འགྲམ་པའི་ཟུར་ན་འཕར་བའི་རྩ་ནི་སྙིང་རྩའོ།  །སྐེའི་རྩ་རྩེའུ་ཆུང་ནི་གློ་བའི་རྩའོ།  །དེ་ལས་གྱེས་པའི་རྩ་ནི་རྩེ་ནག་ཅེས་བྱ་སྟེ་གློ་བུའི་རྩ་ཡིན།  རྩེའུ་ཆུང་གི་མདུན་ངོས་ནས་མར་ལ་རྒྱུ་བའི་རྩ་ནི་རྩེ་འདྲ་ཞེས་བྱ་སྟེ་སྙིང་གི་རྩ་ཡིན།  ཨོལ་གོང་གི་སྟེང་ནས་མར་རྒྱུ་བ་ནི་སྙིང་རྩ་མེ་རུ་ཞེས་བྱ་སྟེ་སྙིང་རྩའོ།  །དེ་ནས་ལག་པའི་རྩ་ལ་དཔུང་པའི་སྙིང་སྟེང་ནས་མར་ལ་རྒྱུ་བ་ནི་དཔུང་རྩ་ཞེས་བྱ་སྟེ་རྩེ་ཞབས་ཀྱང་ཟེར་གློ་མའི་རྩ་ཡིན།  གྲུ་མོའི་ནང་ཟུར་ནས་སོར་བཞི་ཡར་བཅལ་བ་ན་གྲུ་མགོ་མཆིན་པའི་རྩ་ཡིན།  ལག་པའི་ཁུག་ཟུར་ན་སྣོད་ཀ་ཞེས་ཀྱང་བྱ།  ཕོ་བའི་ཨ་སོ་ལི་ཀ་ཞེས་ཀྱང་བྱ་སྟེ་ཕོ་བའི་རྩ་ཡིན།  ཁུག་དྲང་པོ་ན་སྙིང་གི་ཨ་སོ་ལི་ཀ་ཞེས་བྱ་སྟེ།  ཁ་ཅིག་གློ་སྙིང་འདམས་རྩའང་ཟེར།  སྙིང་གི་རྩ་ཡིན།  ཁུག་གི་མར་ཟུར་ན་གློ་བའི་ཨ་སོ་ལི་ཀ་ཞེས་གློ་མའི་རྩ་ཡིན།  སྣོད་ཀ་ཞབས་ཀྱི་འདམས་རྩ་ཁ་སྦྲག་ཏུ་གནས་ཏེ་བད་མཁྲིས་ཀྱི་འདོམ་རྩའོ།  །མཆིན་རྩ་ལས་ནང་དུ་གནས་པ་ནི་མཁྲིས་པའི་གསེར་མདུང་ཅེས་བྱ་སྟེ་མཁྲིས་པའི་རྩ་ཡིན།  མཆིན་རྩ་ལས་གྲུ་མགོའི་གྱེན་སོར་བཞིར་གཞལ་མཚམས་མཆིན་པའི་རུ་ཐུང་ཞེས་བྱ་སྟེ་མཆིན་སྤང་ཆེན་མོའི་རྩ་ཡིན།  དེ་ནས་ཡར་སོར་བཞི་བཅལ་བ་ན་གཤའ་རིང་ཞེས་བྱ་སྟེ་མཆིན་པ་སྤང་ཆུང་གི་རྩ་ཡིན།  དེ་ནས་ཡར་སོར་བཞི་བཅལ་བ་ན་ཤ་རུ་མོན་རུ་ཞེས་བྱ་སྟེ་སྤང་ཆུང་དང་དགྲ་ལྕེ་འདོམས་པའི་རྩ་ཡིན།  དེ་ནས་སོར་བཞི་བཅལ་བ་ན་ཕྲན་བུ་ཞེས་བྱ་སྟེ་དགྲ་ལྕེའི་རྩ་ཡིན།  མཁྲིག་མའི་རྒྱབ་ཚིག་ཐོག་ལ་ཉེ་བ་ནི་རྒྱབ་རྩ་དྲུག་འདུས་ཞེས་བྱ་སྟེ་དོན་སྣོད།  མཐེབ་ཆེན་ཞབས་ནས་འཕར་རྩ་སོར་བཞི་བཅལ་བ་ན་སྐྱོར་གང་ཞེས་བྱ་སྟེ་གློ་བུའི་རྩ་ཡིན།  དེ་ནས་སོར་བཞི་བཅལ་བ་ནི་གོང་རྩ་ཞེས་བྱ་སྟེ་གློ་སྟོད་བུ་ལ་ཉེ་བའི་རྩ་ཡིན།  དེ་ནས་སོར་བཞི་བཅལ་བ་ན་སྒང་རྩ་ཞེས་བྱ་སྟེ་རྒྱབ་ཕྱོགས་གློ་མར་ཉེ་བའི་རྩ་ཡིན།  དེ་ནས་ལག་པའི་རྒྱབ་ལས་མར་གྱེས་པའི་རྩ་ནི།  སྐྱོར་གོང་ཡིན་ནམ་མ་དཔེ་ལ་མི་འདུག་མཆན།  ཞེས་བྱ་སྟེ་གློ་མའི་རྩ་ཡིན་ནོ།  །ལག་པའི་ཐལ་གོང་གུང་མོའི་སྟེང་ནས་ཕོ་གདུང་ཞེས་མཆིན་པ་ཕོ་གདུང་གི་རྩའོ།  །མཐེབ་ཆེན་གྱི་སྟེང་ན་ཡར་སོང་བ་མཐེབ་སྐྱོར་ཞེས་བྱ་སྟེ་གློ་བུའི་རྩ་ཡིན།  སྐད་འགགས་སེལ།  འཛུབ་མོའི་སྟེང་ནས་ཟུར་ལ་སོང་བ་འཛུབ་སྐྱོར་ཞེས་གློ་བུའི་རྩ་ཡིན།  སྐད་ལ་ཕན།  གུང་མོའི་སྟེང་ནས་ཟུར་ལ་སོང་བ་ནི་གུང་སྐྱོར་ཞེས་བྱ་སྟེ་མཆིན་པ་དང་ཕོ་བ་བསྡོངས་པའི་རྩ་ཡིན།  སྲིན་ལག་གི་སྟེང་ནས་ཟུར་ལ་སོང་བ་ནི་སྲིན་སྐྱོར་མཆུ་ལ་ཕན་ཞེས་བྱ་སྟེ་ཕོ་བ་དང་མཚེར་པའི་རྩ་ཡིན།  མཐེའུ་ཆུང་སྟེང་ནས་ཟུར་ལ་སོང་བ་ནི་མཐེའུ་ཆུང་སྐྱོར་ཏེ་མཁལ་རང་ལ་ཕན་མའི་རྩ་ཡིན།  དེ་ནས་རྐང་པའི་གདབ་རྩ་བསྟན་པ་ནི།  དཔུང་ཚིག་ནང་ཟུར་མཐོ་གང་གྱེན་ལ་བཅལ་བའི་ནང་མན་ཆོད།  ཆག་གང་གྱེན་ལ་བཅལ་བ་ཡན་ཆོད་ཀྱི་བར་གྱི་རྩ་བོ་ཆེའི་གདབ་ས་སྣོད་ཀུན་གྱི་རྩའོ།  །ལྷྭམ་སྒྲོགས་འཆིང་བའི་རྩའང་སྣོད་ཀུན་གྱི་རྩའོ།  །དེ་ལས་གྱེས་ནས་ངར་གདོང་ནག་པོ་ཞེས་བྱ་སྟེ་མཁལ་མའི་གཞི་ཆེ་བའི་རྩའོ།  །ལོང་བུའི་ནང་ལོག་གི་རྩ་ནི་ལོང་བུ་དཔྱངས་ཞེས་བྱ་སྟེ་ལོང་གི་རྩ་ཡིན།  སྒབ་ཁུང་བྱིན་པའི་སྟེང་ནས་མར་རྩ་གསུམ་ཡོད་པའི་ས་ནི་སྒབ་རྩ་ནག་པོ་སྨད་གསུམ་ཞེས་བྱ་སྟེ།  དེའི་དབུས་མའི་ལྷྭམ་སྒྲོགས་འཆིང་སའི་འོག་བྱིན་སྙིང་གི་གོང་དུ་མཆིན་པའི་རྩ་ཡིན།  རྟིང་པའི་དྲེགས་མཚམས་ནས་གྱེན་ལ་འཛུབ་གང་བཅལ་བ་ན་གནས་པ་ནི་བྱིན་འཇུག་ཅེས་བྱ་སྟེ་མཁལ་མའི་རྩ་ཡིན།  ལོང་བུའི་ཕྱི་ལོག་ནས་ཚུར་ལ་འཁྱུད་པ་ནི་ལོང་བུའི་ཕྱི་གྲ་ཡིན་ཏེ་མཁལ་མའི་རྩ་ཡིན།  བོལ་གྱི་ཡོབ་གང་ན་མར་རྒྱུག་པ་ནི་ཡོབ་གོང་ཞེས་བྱ་སྟེ་མཁལ་མའི་རྩ་ཡིན།  བོལ་གོང་ནས་འཕྲེད་ལ་རྒྱུག་པ་ནི།  བོལ་གྱི་རྩ་འཕྲེད་ཐག་པ་འདྲ།  ཞེས་པ་སྟེ་དེའང་མཁལ་མའི་རྩའོ།  །རྐང་པའི་རྒྱུ་མའི་ནང་དུ་བཀུག་ན་རྒྱུ་མ་གོང་དུ་གཉེར་མ་གསུམ་འབྱུང་སྟེ།  དེའི་གཉེར་མ་དབུས་མའི་འོག་ཏུ་རྒྱུ་མ་ཁུང་གི་རྩ་ནག་ཅེས་བྱ་སྟེ།  དེ་ནི་མཆིན་པའི་རྩ་ཡིན།  གདབ་ཐབས་གཉིས་ལེན་ནི་ཐོག་མར་པགས་པ་དང་རྩ་དཔྲལ།  དེ་ནས་རྩར་གདབ་པའོ།  །མཛོ་སྣ་ནི་ལག་པས་རྩ་བགག་སྟེ་འཕྲེད་དུ་ཐལ་མར་ཕུག་ནས་རྨ་ཁ་ནས་ཁྲག་དབྱུང་ངོ།  །མདུང་ཐབས་ནི་གཡོན་གྱིས་རྩ་བགག་ལ་གཡས་ཀྱིས་མདུང་ཐབས་སུ་བརྒྱབ་སྟེ་རྩ་གཤག་པའོ།  །དོལ་ཆོད་ནི་ཙག་བུ་བསྙལ་ཏེ་མཛོ་སྣ་བཞིན་ཏལ་གྱིས་བཏང་ལ་སོ་གྱེན་ལ་བསྟེན་ཏེ་བཅད་པའམ་རྩ་ཕྲན་ལྟ་བུ་འདྲུད་ནས་བཅད་པའོ།  །གློ་ཕུག་ནི་གློ་གཡས་གཡོན་ཕུག་པའོ།  །ཕོ་བའི་གོང་ཨ་སོ་ལི་ལ་འཕར་རྩ་ཡོད་པས་མ་བསྙལ་གོང་དུ་ཐད་ལ་གདབས།  གྲུ་མགོ་ལའང་སྙིང་རྩ་ལ་གཟབ།  གློ་བའི་སྐྱོར་གོང་ལ་གཤོང་གཤོང་པོར་བལྟ་རྩ་ལོད་པས་གཟབ།  ཕོ་གདུང་ལ་གུང་སྲིན་བར་ན་སྨིན་བུའི་གནད་ལ་གཟབ།  ཡོབ་གང་ལ་སྙིང་རྩ་ཡོད་པས་གཟབ།  སྒབ་རྩའི་སྐབས་བྱིན་སྙིང་ལ་གཟབ།  མིག་རྩ་འགྲེང་བུ་ནི་སྐྲ་མཚམས་སུ་སྟོད་ལ་གདབ།  དེ་དམས་ན་མིག་ཅ་རེ་ལོང་དུ་འགྲོ་བས་གཟབ།  སྙིང་རྩ་མེ་རུལ་གཉིས་ལེན་བྱས་ཏེ་པགས་པ་དྲལ།  རྩ་མངོན་པ་དང་རྒྱ་ཁབ་བཀུག་པས་རྩ་ཡར་བསླངས་ལ་མདུང་ཐབས་ཀྱིས་བཀལ་ལ་གདབ་བོ།  །རྒྱུ་མ་ཁུག་གི་རྩ་ནག་ལ་བཙག་བུ་སོར་གཅིག་གཏིང་དུ་བརྒྱབ་ལ་ཁྲག་ནག་པོ་བཏོན་ལ་མེ་བཙའ་བསྲེག་གོ།  ། །  ༈",
+ "notes": [
+  {
+   "rows": [
+    8
+   ],
+   "start": 29,
+   "end": 33,
+   "readings": [
+    {
+     "text": "པའི་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པའི་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    15
+   ],
+   "start": 53,
+   "end": 56,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    27
+   ],
+   "start": 92,
+   "end": 95,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    30
+   ],
+   "start": 104,
+   "end": 108,
+   "readings": [
+    {
+     "text": "སྐྲ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སྐུ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "unfolded_1to1"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "unfolded_1to1"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "unfolded_1to1"
+  },
+  {
+   "rows": [
+    46
+   ],
+   "start": 166,
+   "end": 169,
+   "readings": [
+    {
+     "text": "བད་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པད་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "pa_ba"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "pa_ba"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "pa_ba"
+  },
+  {
+   "rows": [
+    50
+   ],
+   "start": 185,
+   "end": 188,
+   "readings": [
+    {
+     "text": "རྩ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རྩ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    52
+   ],
+   "start": 191,
+   "end": 194,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    72
+   ],
+   "start": 262,
+   "end": 266,
+   "readings": [
+    {
+     "text": "མཁལ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "མཁལ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    76
+   ],
+   "start": 276,
+   "end": 279,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    90
+   ],
+   "start": 332,
+   "end": 335,
+   "readings": [
+    {
+     "text": "བད་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པད་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "pa_ba"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "pa_ba"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "pa_ba"
+  },
+  {
+   "rows": [
+    92
+   ],
+   "start": 338,
+   "end": 342,
+   "readings": [
+    {
+     "text": "གྱི་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གྱི་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    98
+   ],
+   "start": 360,
+   "end": 363,
+   "readings": [
+    {
+     "text": "བད་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པད་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "pa_ba"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "pa_ba"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "pa_ba"
+  },
+  {
+   "rows": [
+    100
+   ],
+   "start": 369,
+   "end": 375,
+   "readings": [
+    {
+     "text": "འདོམས་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "འཛོམས་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "unfolded_1to1"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "unfolded_1to1"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "unfolded_1to1"
+  },
+  {
+   "rows": [
+    104
+   ],
+   "start": 385,
+   "end": 388,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    109
+   ],
+   "start": 405,
+   "end": 410,
+   "readings": [
+    {
+     "text": "གཉིས་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གཉིས་པ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "case_marker/change"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "case_marker/change"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/change"
+  },
+  {
+   "rows": [
+    116
+   ],
+   "start": 433,
+   "end": 436,
+   "readings": [
+    {
+     "text": "ནི་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ནི་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    128
+   ],
+   "start": 478,
+   "end": 481,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    136
+   ],
+   "start": 512,
+   "end": 517,
+   "readings": [
+    {
+     "text": "རྒྱུ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རྒྱུ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    148
+   ],
+   "start": 555,
+   "end": 558,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    165
+   ],
+   "start": 621,
+   "end": 1743,
+   "readings": [
+    {
+     "text": "རྩའོ།  །དེ་ཁུག་པར་སོང་བའི་སྣ་རྩེའང་མཆིན་རྩའོ།  །སྣ་བུག་གཉིས་ཀྱི་ཕུགས་སུ་རྔུལ་རྩ་ནག་པོ་ཞེས་བྱ་སྟེ་དོན་སྣོད་ཐམས་ཅད་འདུས་པའི་རྩའོ།  །ལྕེ་ཡི་འོག་ན་གནས་པའི་རྩ་ནི་ར་མ་ལུག་ཅེས་བྱ་སྟེ་མཆིན་པའི་རྩའོ།  །མ་མཆུ་ལ་གནས་པའི་འཕར་རྩ་ནི་མཚེར་པའི་རྩའོ།  །འགྲམ་པའི་ཟུར་ན་འཕར་བའི་རྩ་ནི་སྙིང་རྩའོ།  །སྐེའི་རྩ་རྩེའུ་ཆུང་ནི་གློ་བའི་རྩའོ།  །དེ་ལས་གྱེས་པའི་རྩ་ནི་རྩེ་ནག་ཅེས་བྱ་སྟེ་གློ་བུའི་རྩ་ཡིན།  རྩེའུ་ཆུང་གི་མདུན་ངོས་ནས་མར་ལ་རྒྱུ་བའི་རྩ་ནི་རྩེ་འདྲ་ཞེས་བྱ་སྟེ་སྙིང་གི་རྩ་ཡིན།  ཨོལ་གོང་གི་སྟེང་ནས་མར་རྒྱུ་བ་ནི་སྙིང་རྩ་མེ་རུ་ཞེས་བྱ་སྟེ་སྙིང་རྩའོ།  །དེ་ནས་ལག་པའི་རྩ་ལ་དཔུང་པའི་སྙིང་སྟེང་ནས་མར་ལ་རྒྱུ་བ་ནི་དཔུང་རྩ་ཞེས་བྱ་སྟེ་རྩེ་ཞབས་ཀྱང་ཟེར་གློ་མའི་རྩ་ཡིན།  གྲུ་མོའི་ནང་ཟུར་ནས་སོར་བཞི་ཡར་བཅལ་བ་ན་གྲུ་མགོ་མཆིན་པའི་རྩ་ཡིན།  ལག་པའི་ཁུག་ཟུར་ན་སྣོད་ཀ་ཞེས་ཀྱང་བྱ།  ཕོ་བའི་ཨ་སོ་ལི་ཀ་ཞེས་ཀྱང་བྱ་སྟེ་ཕོ་བའི་རྩ་ཡིན།  ཁུག་དྲང་པོ་ན་སྙིང་གི་ཨ་སོ་ལི་ཀ་ཞེས་བྱ་སྟེ།  ཁ་ཅིག་གློ་སྙིང་འདམས་རྩའང་ཟེར།  སྙིང་གི་རྩ་ཡིན།  ཁུག་གི་མར་ཟུར་ན་གློ་བའི་ཨ་སོ་ལི་ཀ་ཞེས་གློ་མའི་རྩ་ཡིན།  སྣོད་ཀ་ཞབས་ཀྱི་འདམས་རྩ་ཁ་སྦྲག་ཏུ་གནས་ཏེ་བད་མཁྲིས་ཀྱི་འདོམ་རྩའོ།  །མཆིན་རྩ་ལས་ནང་དུ་གནས་པ་ནི་མཁྲིས་པའི་གསེར་མདུང་ཅེས་བྱ་སྟེ་མཁྲིས་པའི་རྩ་ཡིན།  མཆིན་རྩ་ལས་གྲུ་མགོའི་གྱེན་སོར་བཞིར་གཞལ་མཚམས་མཆིན་པའི་",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 66.66666666666666,
+      "supporters": [
+       "tsadra",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 99.79094076655052,
+        "raw": null
+       }
+      ],
+      "combined": 66.52729384436701,
+      "abstained": []
+     },
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "རྩའོ། །\n\f\n༄༅། །\n\f\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "divergent"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "divergent"
+    },
+    {
+     "text": "རྩའོ།  །དེ་ཁུག་པར་སོང་བའི་སྣ་རྩེའང་མཆིན་རྩའོ།  །སྣ་བུག་གཉིས་ཀྱི་ཕུགས་\nསུ་རྔུལ་རྩ་ནག་པོ་ཞེས་བྱ་སྟེ་དོན་སྣོད་ཐམས་ཅད་འདུས་པའི་རྩའོ།  །ལྕེ་ཡི་འོག་ན་གནས་པའི་རྩ་ནི་ར་མ་ལུག་ཅེས་བྱ་སྟེ་མཆིན་པའི་རྩའོ།  །མ་མཆུ་ལ་གནས་པའི་འཕར་རྩ་ནི་མཚེར་པའི་རྩའོ།  །\nའགྲམ་པའི་ཟུར་ན་འཕར་བའི་རྩ་ནི་སྙིང་རྩའོ།  །སྐེའི་རྩ་རྩེའུ་ཆུང་ནི་གློ་བའི་རྩའོ།  །དེ་ལས་གྱེས་པའི་རྩ་ནི་རྩེ་ནག་ཅེས་བྱ་སྟེ་གློ་བུའི་རྩ་ཡིན།  རྩེའུ་ཆུང་གི་མདུན་ངོས་ནས་མར་ལ་རྒྱུ་བའི་རྩ་ནི་རྩེ་\n༄༅།  །འདྲ་ཞེས་བྱ་སྟེ་སྙིང་གི་རྩ་ཡིན།  ཨོལ་གོང་གི་སྟེང་ནས་མར་རྒྱུ་བ་ནི་སྙིང་རྩ་མེ་རུ་ཞེས་བྱ་སྟེ་སྙིང་རྩའོ།  །དེ་ནས་ལག་པའི་རྩ་ལ་དཔུང་པའི་སྙིང་སྟེང་ནས་མར་ལ་རྒྱུ་བ་ནི་དཔུང་རྩ་ཞེས་བྱ་སྟེ་\nརྩེ་ཞབས་ཀྱང་ཟེར་གློ་མའི་རྩ་ཡིན།  གྲུ་མོའི་ནང་ཟུར་ནས་སོར་བཞི་ཡར་བཅལ་བ་ན་གྲུ་མགོ་མཆིན་པའི་རྩ་ཡིན།  ལག་པའི་ཁུག་ཟུར་ན་སྣོད་ཀ་ཞེས་ཀྱང་བྱ།  ཕོ་བའི་ཨ་སོ་ལི་ཀ་ཞེས་ཀྱང་བྱ་སྟེ་ཕོ་\nབའི་རྩ་ཡིན།  ཁུག་དྲང་པོ་ན་སྙིང་གི་ཨ་སོ་ལི་ཀ་ཞེས་བྱ་སྟེ།  ཁ་ཅིག་སློ་སྙིང་འདམས་རྩའང་ཟེར།  སྙིང་གི་རྩ་ཡིན།  ཁུག་ཀྱི་མར་ཟུར་ན་གློ་བའི་ཨ་སོ་ལི་ཀ་ཞེས་གློ་མའི་རྩ་ཡིན།  སྣོད་ཀ་ཞབས་\nཀྱི་འདམས་རྩ་ཁ་སྦྲག་ཏུ་གནས་ཏེ་བད་མཁྲིས་ཀྱི་འདོམ་རྩའོ།  །མཆིན་རྩ་ལས་ནང་དུ་གནས་པ་ནི་མཁྲིས་པའི་གསེར་མདུང་ཅེས་བྱ་སྟེ་མཁྲིས་པའི་རྩ་ཡིན།  མཆིན་རྩ་ལས་གྲུ་མགོའི་གྱེན་སོར་བཞིར་\nགཞལ་མཚམས་མཆིན་པའི་",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "divergent"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "2014_json"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 99.79094076655052,
+        "raw": null
+       }
+      ],
+      "combined": 16.631823461091752,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "divergent"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 66.6433973240256,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "divergent"
+  },
+  {
+   "rows": [
+    177
+   ],
+   "start": 1785,
+   "end": 1788,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    184
+   ],
+   "start": 1809,
+   "end": 1811,
+   "readings": [
+    {
+     "text": "བ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "case_marker/allomorph"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "case_marker/allomorph"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/allomorph"
+  },
+  {
+   "rows": [
+    198
+   ],
+   "start": 1856,
+   "end": 1859,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    202
+   ],
+   "start": 1868,
+   "end": 1872,
+   "readings": [
+    {
+     "text": "སོར་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སོང་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "visual_ocr_confusion"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "visual_ocr_confusion"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "visual_ocr_confusion"
+  },
+  {
+   "rows": [
+    206
+   ],
+   "start": 1882,
+   "end": 1889,
+   "readings": [
+    {
+     "text": "ན་ཤ་རུ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ན་\nཤརུ་",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    217
+   ],
+   "start": 1926,
+   "end": 1932,
+   "readings": [
+    {
+     "text": "འདོམས་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "འདོམས་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    221
+   ],
+   "start": 1942,
+   "end": 1945,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    238
+   ],
+   "start": 2001,
+   "end": 2004,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    252
+   ],
+   "start": 2055,
+   "end": 2059,
+   "readings": [
+    {
+     "text": "ཞེས་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཞེས་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    257
+   ],
+   "start": 2074,
+   "end": 2077,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    268
+   ],
+   "start": 2114,
+   "end": 2116,
+   "readings": [
+    {
+     "text": "ན་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ན་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    278
+   ],
+   "start": 2151,
+   "end": 2154,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    282
+   ],
+   "start": 2164,
+   "end": 2168,
+   "readings": [
+    {
+     "text": "བཞི་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བ་ཞི་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    299
+   ],
+   "start": 2222,
+   "end": 2225,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    301
+   ],
+   "start": 2228,
+   "end": 2231,
+   "readings": [
+    {
+     "text": "ནས་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ནས་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    303
+   ],
+   "start": 2235,
+   "end": 2239,
+   "readings": [
+    {
+     "text": "བཞི་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བའི་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "unfolded_1to1"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "unfolded_1to1"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "unfolded_1to1"
+  },
+  {
+   "rows": [
+    320
+   ],
+   "start": 2296,
+   "end": 2299,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    324
+   ],
+   "start": 2308,
+   "end": 2312,
+   "readings": [
+    {
+     "text": "པའི་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པའི་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    331
+   ],
+   "start": 2335,
+   "end": 2379,
+   "readings": [
+    {
+     "text": "ནི།  སྐྱོར་གོང་ཡིན་ནམ་མ་དཔེ་ལ་མི་འདུག་མཆན།  ",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 66.66666666666666,
+      "supporters": [
+       "tsadra",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 66.66666666666666,
+      "abstained": []
+     },
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "ནི། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "divergent"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "divergent"
+    },
+    {
+     "text": "ནི།  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "divergent"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "2014_json"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "divergent"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 66.66666666666667,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "divergent"
+  },
+  {
+   "rows": [
+    340
+   ],
+   "start": 2407,
+   "end": 2411,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    348
+   ],
+   "start": 2439,
+   "end": 2442,
+   "readings": [
+    {
+     "text": "ནས་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ནས་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    358
+   ],
+   "start": 2476,
+   "end": 2480,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    374
+   ],
+   "start": 2540,
+   "end": 2543,
+   "readings": [
+    {
+     "text": "རྩ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རྩ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    376
+   ],
+   "start": 2546,
+   "end": 2549,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    380
+   ],
+   "start": 2561,
+   "end": 2564,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    392
+   ],
+   "start": 2609,
+   "end": 2613,
+   "readings": [
+    {
+     "text": "གློ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གློ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    396
+   ],
+   "start": 2624,
+   "end": 2627,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    400
+   ],
+   "start": 2635,
+   "end": 2638,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    407
+   ],
+   "start": 2661,
+   "end": 2667,
+   "readings": [
+    {
+     "text": "སོང་བ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སོངས་པ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "case_marker/allomorph",
+      "homophone"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "homophone"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "a reading differs for another reason",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "homophone"
+  },
+  {
+   "rows": [
+    421
+   ],
+   "start": 2717,
+   "end": 2720,
+   "readings": [
+    {
+     "text": "རྩ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རྩ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    423
+   ],
+   "start": 2723,
+   "end": 2726,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    440
+   ],
+   "start": 2784,
+   "end": 2787,
+   "readings": [
+    {
+     "text": "བྱ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བྱ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    449
+   ],
+   "start": 2814,
+   "end": 2817,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    457
+   ],
+   "start": 2845,
+   "end": 2850,
+   "readings": [
+    {
+     "text": "བ་ནི་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བའི་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "case_marker/change"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "case_marker/change"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/change"
+  },
+  {
+   "rows": [
+    469
+   ],
+   "start": 2891,
+   "end": 2894,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    471
+   ],
+   "start": 2897,
+   "end": 2900,
+   "readings": [
+    {
+     "text": "ནས་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ནས་\n\f\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    479
+   ],
+   "start": 2924,
+   "end": 2927,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    486
+   ],
+   "start": 2950,
+   "end": 2955,
+   "readings": [
+    {
+     "text": "གྱེན་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གྱེན་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    493
+   ],
+   "start": 2974,
+   "end": 2977,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    514
+   ],
+   "start": 3048,
+   "end": 3057,
+   "readings": [
+    {
+     "text": "།  །ལྷྭམ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 70.0,
+        "raw": null
+       }
+      ],
+      "combined": 58.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །ལྷམ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "homophone_strict"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "homophone_strict"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 77.77777777777779,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "homophone_strict"
+  },
+  {
+   "rows": [
+    523
+   ],
+   "start": 3095,
+   "end": 3099,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    528
+   ],
+   "start": 3113,
+   "end": 3116,
+   "readings": [
+    {
+     "text": "ངར་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ངར་\n༄༅།  །",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "yig_mgo"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "yig_mgo"
+  },
+  {
+   "rows": [
+    541
+   ],
+   "start": 3161,
+   "end": 3165,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    559
+   ],
+   "start": 3227,
+   "end": 3230,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    561
+   ],
+   "start": 3234,
+   "end": 3238,
+   "readings": [
+    {
+     "text": "ཁུང་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཁུང་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    572
+   ],
+   "start": 3276,
+   "end": 3279,
+   "readings": [
+    {
+     "text": "ནི་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ནི་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    582
+   ],
+   "start": 3311,
+   "end": 3314,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    586
+   ],
+   "start": 3328,
+   "end": 3333,
+   "readings": [
+    {
+     "text": "ལྷྭམ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 70.0,
+        "raw": null
+       }
+      ],
+      "combined": 58.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ལྷམ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "homophone_strict"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "homophone_strict"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 77.77777777777779,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "homophone_strict"
+  },
+  {
+   "rows": [
+    600
+   ],
+   "start": 3388,
+   "end": 3391,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    606
+   ],
+   "start": 3414,
+   "end": 3419,
+   "readings": [
+    {
+     "text": "གྱེན་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གྱེན་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    614
+   ],
+   "start": 3441,
+   "end": 3443,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    625
+   ],
+   "start": 3481,
+   "end": 3484,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    646
+   ],
+   "start": 3558,
+   "end": 3561,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    657
+   ],
+   "start": 3596,
+   "end": 3600,
+   "readings": [
+    {
+     "text": "གོང་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གོང་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    661
+   ],
+   "start": 3611,
+   "end": 3615,
+   "readings": [
+    {
+     "text": "མཁལ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "མཁལ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    664
+   ],
+   "start": 3622,
+   "end": 3628,
+   "readings": [
+    {
+     "text": "ཡིན།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཡིན་ནོ། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "case_marker/change"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "case_marker/change"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/change"
+  },
+  {
+   "rows": [
+    673
+   ],
+   "start": 3657,
+   "end": 3660,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    681
+   ],
+   "start": 3685,
+   "end": 3688,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    689
+   ],
+   "start": 3715,
+   "end": 3719,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    700
+   ],
+   "start": 3756,
+   "end": 3760,
+   "readings": [
+    {
+     "text": "གོང་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཀོང་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "homophone"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "homophone"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "homophone"
+  },
+  {
+   "rows": [
+    705
+   ],
+   "start": 3775,
+   "end": 3781,
+   "readings": [
+    {
+     "text": "འབྱུང་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "འབྱུང་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    707
+   ],
+   "start": 3784,
+   "end": 3787,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  \n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    721
+   ],
+   "start": 3835,
+   "end": 3839,
+   "readings": [
+    {
+     "text": "ཅེས་",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "ཞེས་",
+     "sigla": [
+      "1977_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "case_marker/allomorph"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "case_marker/allomorph"
+    }
+   ],
+   "tag": "rule/particle",
+   "weighing": null,
+   "rules_used": [
+    {
+     "rule": "particle",
+     "reference": "quote",
+     "source": "ཞེས",
+     "target": "ཅེས"
+    }
+   ],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "case_marker/allomorph"
+  },
+  {
+   "rows": [
+    724
+   ],
+   "start": 3845,
+   "end": 3848,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    731
+   ],
+   "start": 3869,
+   "end": 3872,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    743
+   ],
+   "start": 3911,
+   "end": 3918,
+   "readings": [
+    {
+     "text": "དཔྲལ།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "དབྲལ། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "pa_ba"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "pa_ba"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "pa_ba"
+  },
+  {
+   "rows": [
+    749
+   ],
+   "start": 3935,
+   "end": 3939,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    752
+   ],
+   "start": 3946,
+   "end": 3949,
+   "readings": [
+    {
+     "text": "ནི་",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "ནི་\n\f\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "ནི་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    770
+   ],
+   "start": 4008,
+   "end": 4012,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    775
+   ],
+   "start": 4029,
+   "end": 4034,
+   "readings": [
+    {
+     "text": "གྱིས་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཀྱིས་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "case_marker/allomorph"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "case_marker/allomorph"
+    }
+   ],
+   "tag": "rule/particle",
+   "weighing": null,
+   "rules_used": [
+    {
+     "rule": "particle",
+     "reference": "genitive",
+     "source": "ཀྱིས",
+     "target": "གྱིས"
+    }
+   ],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "case_marker/allomorph"
+  },
+  {
+   "rows": [
+    789
+   ],
+   "start": 4084,
+   "end": 4088,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    794
+   ],
+   "start": 4102,
+   "end": 4105,
+   "readings": [
+    {
+     "text": "བུ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བུ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    798
+   ],
+   "start": 4117,
+   "end": 4120,
+   "readings": [
+    {
+     "text": "སྣ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སྣ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    819
+   ],
+   "start": 4195,
+   "end": 4199,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    828
+   ],
+   "start": 4230,
+   "end": 4234,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    838
+   ],
+   "start": 4262,
+   "end": 4266,
+   "readings": [
+    {
+     "text": "ཡོད་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཡོད་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    845
+   ],
+   "start": 4286,
+   "end": 4288,
+   "readings": [
+    {
+     "text": "ལ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ལ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    847
+   ],
+   "start": 4292,
+   "end": 4295,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    851
+   ],
+   "start": 4307,
+   "end": 4317,
+   "readings": [
+    {
+     "text": "སྙིང་རྩ་ལ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སྙིང་རྩལ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    853
+   ],
+   "start": 4320,
+   "end": 4323,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    867
+   ],
+   "start": 4374,
+   "end": 4377,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    878
+   ],
+   "start": 4415,
+   "end": 4417,
+   "readings": [
+    {
+     "text": "ལ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ལ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    880
+   ],
+   "start": 4420,
+   "end": 4423,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    889
+   ],
+   "start": 4450,
+   "end": 4453,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    897
+   ],
+   "start": 4482,
+   "end": 4485,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    909
+   ],
+   "start": 4526,
+   "end": 4529,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    921
+   ],
+   "start": 4565,
+   "end": 4568,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    923
+   ],
+   "start": 4573,
+   "end": 4576,
+   "readings": [
+    {
+     "text": "རྩ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རྩ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    925
+   ],
+   "start": 4579,
+   "end": 4583,
+   "readings": [
+    {
+     "text": "རུལ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རུ་ལ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    929
+   ],
+   "start": 4596,
+   "end": 4599,
+   "readings": [
+    {
+     "text": "ཏེ་",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "སྟེ་",
+     "sigla": [
+      "1977_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "case_marker/allomorph"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "case_marker/allomorph"
+    }
+   ],
+   "tag": "rule/particle",
+   "weighing": null,
+   "rules_used": [
+    {
+     "rule": "particle",
+     "reference": "connective",
+     "source": "སྟེ",
+     "target": "ཏེ"
+    }
+   ],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "case_marker/allomorph"
+  },
+  {
+   "rows": [
+    933
+   ],
+   "start": 4608,
+   "end": 4611,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    939
+   ],
+   "start": 4628,
+   "end": 4631,
+   "readings": [
+    {
+     "text": "ཁབ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཁབ་\n",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    953
+   ],
+   "start": 4679,
+   "end": 4683,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    962
+   ],
+   "start": 4709,
+   "end": 4712,
+   "readings": [
+    {
+     "text": "བུ་",
+     "sigla": [
+      "tsadra",
+      "2014_json",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2014_json",
+       "2020_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "1977_OCR",
+        "2014_json"
+       ],
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པུ་",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "pa_ba"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "1977_OCR"
+      ],
+      "families": [
+       [
+        "1977_OCR",
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "pa_ba"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "pa_ba"
+  },
+  {
+   "rows": [
+    966
+   ],
+   "start": 4726,
+   "end": 4729,
+   "readings": [
+    {
+     "text": "དུ་",
+     "sigla": [
+      "tsadra",
+      "1977_OCR",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "དུ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    978
+   ],
+   "start": 4769,
+   "end": 4778,
+   "readings": [
+    {
+     "text": "།  །།  ༈",
+     "sigla": [
+      "tsadra",
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "1977_OCR"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "yig_mgo"
+    },
+    {
+     "text": "།  ༈  །།",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  }
+ ]
+}

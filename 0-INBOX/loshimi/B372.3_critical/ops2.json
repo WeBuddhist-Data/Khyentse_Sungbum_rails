@@ -1,0 +1,87 @@
+[
+  {
+    "op": "note",
+    "id": "s0001",
+    "note": "the source begins with a stray shad pair and has no title"
+  },
+  {
+    "op": "note",
+    "id": "s0004ab",
+    "note": "a folio-opening mark (༄༅། །) stands inside the sentence, between མདོ་ and སྡེའི"
+  },
+  {
+    "op": "note",
+    "id": "s0010b",
+    "note": "a folio-opening mark (༄༅། །) stands inside the sentence, between དེ་ and ནས"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0002b",
+      "s0003a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0003b",
+      "s0004aaaaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0004b",
+      "s0005aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0005b",
+      "s0006aaaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0006b",
+      "s0007aaaaaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0007b",
+      "s0008aaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0009b",
+      "s0010aaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011aaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0012",
+      "s0013aa"
+    ]
+  }
+]

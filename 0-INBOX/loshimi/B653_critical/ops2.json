@@ -1,0 +1,42 @@
+[
+  {
+    "op": "note",
+    "id": "s0004",
+    "note": "མཆན། (\"note\") is a label left in the running text; what follows appears to be an annotation"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0006",
+      "s0007a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0007b",
+      "s0008a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0022b",
+      "s0023a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0025b",
+      "s0026a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0026b",
+      "s0027"
+    ]
+  }
+]

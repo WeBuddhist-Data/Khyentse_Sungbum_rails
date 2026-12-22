@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "s0001",
+    "text": "དཔལ་ཀྱེ་རྡོ་རྗེ་གཙོ་རྐྱང་གི་མངོན་རྟོགས་ངག་འདོན་སྙིང་པོ་གསལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ། །  ། །",
+    "syllables": 20,
+    "rule": "standalone:title",
+    "labels": [
+      "title"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0002",
+    "text": "ན་མོ་གུ་རུ་ཤྲཱི་ཧེ་བཛྲཱ་ཡ།  ",
+    "syllables": 8,
+    "rule": "standalone:homage",
+    "labels": [
+      "homage"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0003",
+    "text": "བསྡུས་པའི་ཚུལ་གྱིས་དཔལ་ཀྱཻ་རྡོ་རྗེ་གཙོ་རྐྱང་གི་མངོན་རྟོགས་བསྒོམ་པར་འདོད་པས།  བདེ་བའི་སྟན་ལ་བསམ་གཏན་གྱི་སྤྱོད་ལམ་དང་ལྡན་པས་འདུག་སྟེ།  ",
+    "syllables": 31,
+    "rule": "statement",
+    "labels": [
+      "plain",
+      "leadin"
+    ],
+    "flags": [
+      "long sentence divided after …སྟེ། (over 70 syllables): confirm the cut, or merge back if it cannot be split sensibly (§2.5)",
+      "segment ends without a sentence-final ending"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0004a",
+    "text": "སྐྱབས་ཡུལ་གསལ་བཏབ་ལ།  ",
+    "syllables": 5,
+    "rule": "edit:split",
+    "labels": [
+      "leadin",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0004b",
+    "text": "བདག་དང་འགྲོ་བ་ནམ་མཁའ་དང་མཉམ་པའི་སེམས་ཅན་ཐམས་ཅད་དུས་འདི་ནས་བཟུང་སྟེ་ཇི་སྲིད་བྱང་ཆུབ་སྙིང་པོ་ལ་མཆིས་ཀྱི་བར་དུ་ཕྱོགས་བཅུ་དུས་གསུམ་གྱི་དེ་བཞིན་གཤེགས་པ་ཐམས་ཅད་ཀྱི་སྐུ་གསུང་ཐུགས་ཡོན་ཏན་ཕྲིན་ལས་ཐམས་ཅད་ཀྱི་ངོ་བོ།  ",
+    "syllables": 53,
+    "rule": "edit:split",
+    "labels": [
+      "leadin",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0005",
+    "text": "ཆོས་ཀྱི་ཕུང་པོ་སྟོང་ཕྲག་བརྒྱད་ཅུ་རྩ་བཞིའི་འབྱུང་གནས།  འཕགས་པའི་དགེ་འདུན་ཐམས་ཅད་ཀྱི་མངའ་བདག  །རྗེ་བཙུན་རྩ་བ་དང་བརྒྱུད་པར་བཅས་པའི་དཔལ་ལྡན་བླ་མ་དམ་པ་རྣམས་ལ་སྐྱབས་སུ་མཆིའོ།  །",
+    "syllables": 41,
+    "rule": "statement",
+    "labels": [
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0006",
+    "text": "རྫོགས་པའི་སངས་རྒྱས་བཅོམ་ལྡན་འདས་རྣམས་ལ་སྐྱབས་སུ་མཆིའོ།  །",
+    "syllables": 12,
+    "rule": "statement",
+    "labels": [
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0007",
+    "text": "དམ་པའི་ཆོས་རྣམས་ལ་སྐྱབས་སུ་མཆིའོ།  །",
+    "syllables": 8,
+    "rule": "statement",
+    "labels": [
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0008",
+    "text": "འཕགས་པའི་དགེ་འདུན་རྣམས་ལ་སྐྱབས་སུ་མཆིའོ།  །",
+    "syllables": 9,
+    "rule": "statement",
+    "labels": [
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0009a",
+    "text": "ཞེས་ཅི་ནུས་ཀྱིས་མཐར་ཐལ་མོ་སྦྱར་ཏེ།  ",
+    "syllables": 9,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0009b",
+    "text": "བླ་མ་དང་དཀོན་མཆོག་རིན་པོ་ཆེ་རྣམ་པ་གསུམ་ལ་བདག་ཕྱག་འཚལ་ཞིང་སྐྱབས་སུ་མཆིའོ།  །",
+    "syllables": 19,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0010a",
+    "text": "ཁྱེད་རྣམས་ཀྱིས་བདག་གི་རྒྱུད་བྱིན་གྱིས་བརླབ་ཏུ་གསོལ།  ",
+    "syllables": 11,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0010b",
+    "text": "སྐྱབས་ཡུལ་རྣམས་འོད་དུ་ཞུ་ནས་རང་ལ་ཐིམ་པར་བསམ།  ",
+    "syllables": 12,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0011",
+    "text": "སེམས་ཅན་ཐམས་ཅད་ཀྱི་དོན་དུ་རྫོགས་པའི་སངས་རྒྱས་ཀྱི་གོ་འཕང་ཐོབ་པར་བྱ།  ",
+    "syllables": 17,
+    "rule": "statement",
+    "labels": [
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0012",
+    "text": "དེའི་ཆེད་དུ་བདག་གིས་ལམ་ཟབ་མོ་ཉམས་སུ་བླང་བར་བགྱིའོ།  །",
+    "syllables": 13,
+    "rule": "statement",
+    "labels": [
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0013a",
+    "text": "ཞེས་ལན་གསུམ།  ",
+    "syllables": 3,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0013b",
+    "text": "སེམས་ཅན་ཐམས་ཅད་བདེ་བ་སོགས་ཚད་མེད་བཞི་བསྒོམ།  ",
+    "syllables": 11,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0014",
+    "text": "ཨོཾ་ཤཱུནྱ་ཏཱ་ཛྙཱ་ན་བཛྲ་སྭ་བྷཱ་ཝ་ཨཱཏྨ་ཀོ྅་ཧཾ།  ",
+    "syllables": 12,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0015",
+    "text": "སྟོང་པའི་ངང་ལས་པདྨ་དང་ཉི་མ་བདུད་བཞི་བརྩེགས་པའི་གདན་གྱི་སྟེང་དུ་ཧཱུྃ་ལས་ཐོད་པ་དུམ་བུ་གསུམ་པ་དཔྲལ་བར་སྣ་ཚོགས་རྡོ་རྗེའི་ལྟེ་བ་ལ་ཧཱུྃ་གིས་མཚན་པ།  དེའི་གཡོན་དུ་ཨོཾ་ལས་གྲི་གུག་སྔོ་ནག་ཡུ་བ་ལ་ཨྃ་གིས་མཚན་པ།  ",
+    "syllables": 53,
+    "rule": "statement",
+    "labels": [
+      "plain",
+      "plain"
+    ],
+    "flags": [
+      "segment ends without a sentence-final ending"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0016",
+    "text": "དེ་ཡོངས་སུ་གྱུར་པ་ལས་རང་ཉིད་སྐད་ཅིག་གིས་དཔལ་ཀྱེ་རྡོ་རྗེ་སྐུ་མདོག་སྔོན་པོ་ཞལ་བརྒྱད།  ",
+    "syllables": 21,
+    "rule": "standalone:outline",
+    "labels": [
+      "outline"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0017aaaa",
+    "text": "ཕྱག་བཅུ་དྲུག་པ།  ཞབས་བཞི་པ།  ",
+    "syllables": 7,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0017aaab",
+    "text": "རྩ་བའི་ཞལ་སྔོན་པོ།  གཡས་དཀར།  གཡོན་དམར།  སྟེང་ཞལ་དུད་ཀ  །ཞལ་ལྷག་མ་གཉིས་གཉིས་གནག་པ།  ",
+    "syllables": 20,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0017aab",
+    "text": "ཞལ་རེ་རེ་ལ་སྤྱན་གསུམ་གསུམ་དང་ལྡན་ཞིང་མཆེ་བ་བཞི་བཞི་བཙིགས་པ།  དབུ་སྐྲ་སེར་པོ་གྱེན་ཏུ་བརྫེས་པ།  སྤྱི་བོར་སྣ་ཚོགས་རྡོ་རྗེས་མཚན་པ།  ",
+    "syllables": 32,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0017ab",
+    "text": "ཕྱག་བཅུ་དྲུག་གིས་ཐོད་པ་བཅུ་དྲུག་བཟུང་བའི་གཡས་ཀྱི་དང་པོ་ན་གླང་པོ་ཆེ་དཀར་པོ།  །གཡོན་གྱི་དང་པོ་ན་སའི་ལྷ་སེར་པོ།  །དེ་གཉིས་ཀྱིས་ཡུམ་ལ་འཁྱུད་པ།  ",
+    "syllables": 36,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0017b",
+    "text": "གཡས་ཀྱི་གཉིས་པ་ན་རྟ་སྔོན་པོ།  ",
+    "syllables": 8,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0018",
+    "text": "གསུམ་པ་ན་བོང་བུ་གྭ་པ།  ",
+    "syllables": 7,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0019",
+    "text": "བཞི་པ་ན་གླང་སེར་པོ།  ",
+    "syllables": 6,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0020",
+    "text": "ལྔ་པ་ན་རྔ་མོ་ཐལ་ཁ།  ",
+    "syllables": 7,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0021",
+    "text": "དྲུག་པ་ན་མི་དམར་པོ།  ",
+    "syllables": 6,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0022",
+    "text": "བདུན་པ་ན་ཤ་ར་བྷ་སྔོན་པོ།  ",
+    "syllables": 8,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0023",
+    "text": "བརྒྱད་པ་ན་བྱི་བླ་གྭ་པ།  ",
+    "syllables": 7,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0024",
+    "text": "གཡོན་གྱི་གཉིས་པ་ན་ཆུའི་ལྷ་དཀར་པོ།  ",
+    "syllables": 9,
+    "rule": "statement",
+    "labels": [
+      "plain"
+    ],
+    "flags": [
+      "segment ends without a sentence-final ending"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0025",
+    "text": "གསུམ་པ་ན་མེའི་ལྷ་དམར་པོ།  ",
+    "syllables": 7,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0026",
+    "text": "བཞི་པ་ན་རླུང་གི་ལྷ་ལྗང་གུ།  ",
+    "syllables": 8,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0027",
+    "text": "ལྔ་པ་ན་ཟླ་བའི་ལྷ་དཀར་པོ།  ",
+    "syllables": 8,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0028",
+    "text": "དྲུག་པ་ན་ཉི་མའི་ལྷ་དམར་པོ།  ",
+    "syllables": 8,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0029",
+    "text": "བདུན་པ་ན་གཤིན་རྗེ་སྔོན་པོ།  ",
+    "syllables": 7,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0030",
+    "text": "བརྒྱད་པ་ན་ནོར་འཛིན་སེར་པོ།  ",
+    "syllables": 7,
+    "rule": "standalone:heading-bare",
+    "labels": [
+      "heading-bare"
+    ],
+    "flags": [
+      "heading without ནི / ལ: confirm it is a section heading (§3)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0031a",
+    "text": "དབུ་རེ་རེ་ལ་མི་མགོ་སྐམ་པོ་ལྔ་ལྔས་བརྒྱན་ཅིང་།  རློན་པ་ལྔ་བཅུའི་དོ་ཤལ་ཅན།  རུས་པའི་རྒྱན་དྲུག་དང་ལྡན་པ།  ",
+    "syllables": 26,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0031b",
+    "text": "ཞབས་གཡས་གཉིས་བརྐྱངས་པའི་བརླ་ལ་གཡོན་གཉིས་བསྐུམ་པའི་སོར་མོ་རྣམས་གཏད་པའི་སྐྱིལ་ཀྲུང་ཕྱེད་པའི་གར་སྟབས་ཀྱིས་བཞུགས་པ།  ",
+    "syllables": 25,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0032",
+    "text": "སྒེག་ཅིང་དཔའ་བ་མི་སྡུག་པ།  རྒོད་ཅིང་དྲག་ཤུལ་འཇིགས་སུ་རུང་།  །སྙིང་རྗེ་རྔམ་དང་ཞི་བ་ཡི།  །གར་དགུའི་རོ་དང་ལྡན་པ་ཉིད།  །",
+    "syllables": 28,
+    "rule": "stanza",
+    "labels": [
+      "pada",
+      "pada",
+      "pada",
+      "pada"
+    ],
+    "flags": [
+      "verse detected by metre (some lines end on a single shad): confirm it is verse"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0033",
+    "text": "དེའི་པང་ན་ཡུམ་རྡོ་རྗེ་བདག་མེད་མ་སྐུ་མདོག་སྔོན་མོ།  ",
+    "syllables": 13,
+    "rule": "statement",
+    "labels": [
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0034aa",
+    "text": "ཞལ་གཅིག་ཕྱག་གཉིས་སྤྱན་གསུམ་མ།  སྐྲ་སེར་པོ་གྱེན་དུ་བརྫེས་པ།  ",
+    "syllables": 14,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0034ab",
+    "text": "གཡས་གྲི་གུག  །གཡོན་ཐོད་པ་འཛིན་པས་ཡབ་ལ་འཁྱུད་པ།  ",
+    "syllables": 12,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0034b",
+    "text": "མི་མགོ་སྐམ་པོ་ལྔའི་དབུ་རྒྱན་དང་།  ",
+    "syllables": 8,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0035a",
+    "text": "སྐམ་པོ་ལྔ་བཅུའི་དོ་ཤལ་ཅན།  རུས་པའི་རྒྱན་ལྔ་དང་ལྡན་པ།  ",
+    "syllables": 14,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0035b",
+    "text": "ཞབས་གཡོན་བརྐྱང་ཤིང་གཡས་བསྐུམ་པས་ཡབ་ལ་འཁྱུད་པ།  གཉིས་ཀའང་ཡེ་ཤེས་ཀྱི་མེ་འབར་བའི་དབུས་ན་བཞུགས་པ།  ",
+    "syllables": 23,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0036",
+    "text": "དེའི་མིག་ཏུ་གཏི་མུག་རྡོ་རྗེ་མ།  རྣ་བར་ཞེ་སྡང་རྡོ་རྗེ་མ།  སྣ་ལ་སེར་སྣ་རྡོ་རྗེ་མ།  །ཁ་ལ་འདོད་ཆགས་རྡོ་རྗེ་མ།  །ལུས་ལ་ཕྲག་དོག་རྡོ་རྗེ་མ།  །ཡིད་ལ་བདག་མེད་རྣལ་འབྱོར་མ།  །",
+    "syllables": 43,
+    "rule": "stanza",
+    "labels": [
+      "pada",
+      "pada",
+      "pada",
+      "pada",
+      "pada",
+      "pada"
+    ],
+    "flags": [
+      "verse detected by metre (some lines end on a single shad): confirm it is verse"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0037a",
+    "text": "སྤྱི་བོར་སྐུ་རྡོ་རྗེ་མ།  མགྲིན་པར་གསུང་རྡོ་རྗེ་མ།  ཐུགས་ཀར་ཐུགས་རྡོ་རྗེ་མ།  ",
+    "syllables": 18,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0037b",
+    "text": "རང་གི་ཐུགས་ཀའི་ཧཱུྃ་ལས་འོད་ཟེར་འཕྲོས་པས་ཕྱོགས་བཅུའི་སངས་རྒྱས་དང་བྱང་ཆུབ་སེམས་དཔའ་ཐམས་ཅད་དཔལ་ཀྱེ་རྡོ་རྗེ་ཡབ་ཡུམ་གྱི་རྣམ་པར་ཨོཾ་བཛྲ་ས་མཱ་ཛཿ  ",
+    "syllables": 35,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0038",
+    "text": "ཛཿཧཱུྃ་བྃ་ཧོཿ  ",
+    "syllables": 3,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0039",
+    "text": "རང་ལ་གཉིས་སུ་མེད་པར་ཐིམ།  ",
+    "syllables": 7,
+    "rule": "statement",
+    "labels": [
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0040",
+    "text": "སླར་ཡང་ཐུགས་ཀའི་ཧཱུྃ་ལས་འོད་ཟེར་འཕྲོས་པས་དབང་གི་ལྷ་རིགས་ལྔ་འཁོར་དང་བཅས་པ་ཨོཾ་བཛྲ་ས་མཱ་ཛཿ  ",
+    "syllables": 24,
+    "rule": "statement",
+    "labels": [
+      "plain"
+    ],
+    "flags": [
+      "segment ends without a sentence-final ending"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0041",
+    "text": "ཨོཾ་ཨ་བྷི་ཥིཉྩ་མཱཾ་སརྦ་ཏ་ཐཱ་ག་ཏ།  ",
+    "syllables": 10,
+    "rule": "standalone:closing",
+    "labels": [
+      "closing"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0042",
+    "text": "ཞེས་གསོལ་བ་བཏབ་པས།  དབང་གི་ལྷ་རྣམས་ཀྱིས།  ",
+    "syllables": 10,
+    "rule": "rubric",
+    "labels": [
+      "rubric",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0043",
+    "text": "ཨོཾ་བཛྲཱི་བྷ་བ་ཨ་བྷི་ཥིཉྩ་ཧཱུྃ།  ",
+    "syllables": 8,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0044aa",
+    "text": "ཞེས་གསུངས་ཤིང་བུམ་པའི་ཆུས་སྤྱི་བོ་ནས་དབང་བསྐུར།  ",
+    "syllables": 11,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "plain",
+      "plain",
+      "plain",
+      "rubric"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0044ab",
+    "text": "སྐུ་གང་།  དྲི་མ་དག  །ཆུ་ལྷག་མ་ཡར་ལུད་པ་ལས་ཡབ་ཡུམ་གཉིས་ཀ་ལ་མི་བསྐྱོད་པས་དབུར་བརྒྱན།  ",
+    "syllables": 22,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "plain",
+      "plain",
+      "plain",
+      "rubric"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0044b",
+    "text": "ཞེས་བརྗོད་ཅིང་བསམས་ལ་ལྷའི་ང་རྒྱལ་དང་གསལ་སྣང་ལ་སེམས་བཟུང་།  ",
+    "syllables": 14,
+    "rule": "edit:split",
+    "labels": [
+      "rubric",
+      "plain",
+      "plain",
+      "plain",
+      "rubric"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0045a",
+    "text": "དེ་ནས་བཟླས་པ་བྱ་བར་འདོད་པས།  ཡུམ་གྱི་ཐུགས་ཀའི་ཨོཾ་ལས་སྔགས་ཀྱི་ཕྲེང་བ་བྱུང་།  ཞལ་ནས་འཐོན་ཡབ་ཀྱི་ཞལ་དུ་ཞུགས་སྐུའི་དབྱིབས་བརྒྱུད་རྡོ་རྗེའི་ལམ་ནས་བྱུང་སྟེ་ཡུམ་གྱི་པདྨར་ཞུགས།  ",
+    "syllables": 40,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "leadin"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0045b",
+    "text": "སྐུའི་དབྱིབས་བརྒྱུད་དེ་ཡུམ་གྱི་ཞལ་ནས་ཡབ་ཀྱི་ཞལ་དུ་ཞུགས་ཏེ་རྒྱུན་མི་འཆད་པར་འཁོར་བས་བདེ་བ་ཆེན་པོའི་ཡེ་ཤེས་བརྟན་པར་བསམས་ལ།  ",
+    "syllables": 30,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "leadin"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0046",
+    "text": "ཨོཾ་ཨཥྟ་ན་ནཱ་ཡ།  ",
+    "syllables": 5,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0047",
+    "text": "པིངྒ་ལོདྡྷ་ཀེ་ཤ་ཝརྟྨ་ནེ།  ཙ་ཏུ་རྦིངྴ་ཏི་ནེ་ཏྲཱ་ཡ།  ",
+    "syllables": 13,
+    "rule": "statement",
+    "labels": [
+      "plain",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0048",
+    "text": "ཥོ་ཌ་ཤ་བྷུ་ཛ་ཡ།  ",
+    "syllables": 6,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0049",
+    "text": "ཀྲྀཥྞ་ཛི་མཱུ་ཏ་ཝ་པུ་ཥེ།  ",
+    "syllables": 7,
+    "rule": "statement",
+    "labels": [
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0050",
+    "text": "ཀ་པཱ་ལ་མཱ་ལཱ་ནེ་ཀཱ་དྷཱ་རི་ཎེ།  ",
+    "syllables": 10,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0051",
+    "text": "ཨདྷྨ་ཏ་ཀྲཱུ་ར་ཙིཏྟཱ་ཡ།  ",
+    "syllables": 6,
+    "rule": "statement",
+    "labels": [
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0052",
+    "text": "ཨརྡྷེནྟུ་དཾ་ཥྟཱི་ཎེ།  ",
+    "syllables": 4,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0053",
+    "text": "མཱ་ར་ཡ་མཱ་ར་ཡ།  ཀཱ་ར་ཡ་ཀཱ་ར་ཡ།  གརྫྫ་ཡ་གརྫྫ་ཡ།  ཏརྫྫ་ཡ་ཏརྫྫ་ཡ།  ཤོ་ཥ་ཡ་ཤོ་ཥ་ཡ།  སཔྟ་སཱ་ག་རཱ་ན།  བནྡ་བནྡ།  ",
+    "syllables": 33,
+    "rule": "statement",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "leadin",
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0054",
+    "text": "ནཱ་གཱཥྚ་ཀཱན། གྲྀཧྞ་གྲྀཧྞ། ",
+    "syllables": 5,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra",
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0055",
+    "text": "ཤ་ཏྲུན།  ",
+    "syllables": 2,
+    "rule": "statement",
+    "labels": [
+      "plain"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0056",
+    "text": "ཧ་ཧཱ་ཧི་ཧཱི་ཧུ་ཧཱུ་ཧེ་ཧེ་ཧོ་ཧོ་ཧཾ་ཧཿཕཊ་སྭཱ་ཧཱ།  ",
+    "syllables": 14,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0057",
+    "text": "ཞེས་ཉི་ཤུ་རྩ་གཅིག་སོགས་ཅི་ནུས་དང་།  སྤྲོ་ན།  ",
+    "syllables": 11,
+    "rule": "rubric",
+    "labels": [
+      "rubric",
+      "leadin"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0058",
+    "text": "ཨོཾ་དེ་ཝ་པི་ཙུ་བཛྲ་ཧཱུྃ་ཧཱུྃ་ཧཱུྃ་ཕཊ་སྭཱ་ཧཱ།  ",
+    "syllables": 12,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0059",
+    "text": "ཞེས་དང་།  ",
+    "syllables": 2,
+    "rule": "rubric",
+    "labels": [
+      "rubric"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0060",
+    "text": "ཨོཾ་ཨཱཿཨྃ་ཧཱུྃ་ཕཊ་སྭཱ་ཧཱ།  ",
+    "syllables": 6,
+    "rule": "standalone:mantra",
+    "labels": [
+      "mantra"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0061aaaa",
+    "text": "ཞེས་པའང་ཅུང་ཟད་བཟླས་མཐར་ཐལ་མོ་སྦྱར་ཏེ།  ",
+    "syllables": 10,
+    "rule": "edit:split",
+    "labels": [
+      "colophon",
+      "plain",
+      "plain",
+      "rubric",
+      "final-step",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0061aaab",
+    "text": "བདེ་བར་གཤེགས་པ་ཐམས་ཅད་ཀྱི་སྐུ་གསུང་ཐུགས་ཡོན་ཏན་ཕྲིན་ལས་ཐམས་ཅད་ཀྱིས་བདག་དང་སེམས་ཅན་ཐམས་ཅད་ལ་བྱིན་གྱིས་བརླབ་ཏུ་གསོལ།  ",
+    "syllables": 29,
+    "rule": "edit:split",
+    "labels": [
+      "colophon",
+      "plain",
+      "plain",
+      "rubric",
+      "final-step",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0061aab",
+    "text": "མྱུར་དུ་ཕྱག་རྒྱ་ཆེན་པོ་མཆོག་གི་དངོས་གྲུབ་སྙིང་པོ་ཀྱེ་རྡོ་རྗེའི་གོ་འཕང་ཐོབ་པར་བྱིན་གྱིས་བརླབ་ཏུ་གསོལ།  ",
+    "syllables": 24,
+    "rule": "edit:split",
+    "labels": [
+      "colophon",
+      "plain",
+      "plain",
+      "rubric",
+      "final-step",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0061ab",
+    "text": "ཞེས་གསོལ་བ་གདབ།  རང་གི་ཐུགས་ཀའི་ཧཱུྃ་ལས་འོད་ཟེར་འཕྲོས་པས་ཁམས་གསུམ་སྣོད་བཅུད་ཐམས་ཅད་འོད་དུ་ཞུ་ནས་རང་ལ་ཐིམ།  ",
+    "syllables": 27,
+    "rule": "edit:split",
+    "labels": [
+      "colophon",
+      "plain",
+      "plain",
+      "rubric",
+      "final-step",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0061b",
+    "text": "ཡུམ་ཡབ་ལ་ཐིམ།  ",
+    "syllables": 4,
+    "rule": "edit:split",
+    "labels": [
+      "colophon",
+      "plain",
+      "plain",
+      "rubric",
+      "final-step",
+      "final-step"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0062a",
+    "text": "ཡབ་ཀྱི་ཞལ་ཕྱག་ལྷག་མ་རྣམས་རྩ་བའི་ཞལ་ཕྱག་ལ་ཐིམ།  ",
+    "syllables": 13,
+    "rule": "edit:split",
+    "labels": [
+      "final-step",
+      "leadin"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0062b",
+    "text": "རང་ཧེ་རུ་ཀ་ཞལ་གཅིག་ཕྱག་གཉིས་པའི་སྐུར་གྱུར་པའི་མིག་ཏུ་གཏི་མུག་རྡོ་རྗེ་མ་སོགས་ནས།  ",
+    "syllables": 21,
+    "rule": "edit:split",
+    "labels": [
+      "final-step",
+      "leadin"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0063aaa",
+    "text": "ཐུགས་རྡོ་རྗེ་མ།  ",
+    "syllables": 4,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0063aab",
+    "text": "ཨོཾ་སརྦ་ཏཱ་ཐཱ་ག་ཏ་ཀཱ་ཡ་ཝཱ་ཀྐ་ཙིཏྟ་བཛྲ་སྭ་བྷཱ་བ་ཨཏྨ་ཀོ྅་ཧཾ།  ",
+    "syllables": 18,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0063ab",
+    "text": "དགེ་བ་འདི་ཡིས་མྱུར་དུ་བདག  །དགེས་པ་རྡོ་རྗེ་འགྲུབ་གྱུར་ནས་སོགས།  །",
+    "syllables": 15,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0063b",
+    "text": "རིགས་སུ་སྐྱེ་དང་དམ་ཚིག་ཅན།  །སྨྱོ་མེད་ཀྱེ་ཡི་རྡོ་རྗེ་སྟོན།  །བླ་མ་ལ་གུས་སྙིང་རྗེར་ལྡན།  །སྐྱེ་ཞིང་སྐྱེ་བར་འགྱུར་བ་ཤོག  །",
+    "syllables": 28,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0064a",
+    "text": "ལག་པས་རྡོ་རྗེ་དྲིལ་བུ་འཁྲོལ།  །ཟབ་མོའི་ཆོས་ནི་ཀློག་པ་དང་།  །བཙུན་མོའི་ཁུ་བ་མཉམ་ཟས་ཅན།  །སྐྱེ་ཞིང་སྐྱེ་བར་འགྱུར་བ་ཤོག  །",
+    "syllables": 28,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "final",
+      "final",
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0064b",
+    "text": "སེམས་ཅན་ཐམས་ཅད་བདེ་གྱུར་ཅིག  །སེམས་ཅན་ཐམས་ཅད་སྐྱོན་མེད་པར།  །གང་གི་ལམ་གྱིས་གྲོལ་འགྱུར་པ།  །དེ་ཡིས་སངས་རྒྱས་མྱུར་ཐོབ་ཤོག །",
+    "syllables": 28,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "plain",
+      "final",
+      "final",
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0065",
+    "text": "ཅེས་བསྔོ་སྨོན་གྱིས་མཚམས་སྦྱར་ཏེ་སྤྱོད་ལམ་ལ་འཇུག་པའི་ཚེ་རང་དང་སྣང་བ་ཐམས་ཅད་ལྷའི་འཁོར་ལོར་ཤེས་པས།  ",
+    "syllables": 24,
+    "rule": "colophon",
+    "labels": [
+      "rubric"
+    ],
+    "flags": [
+      "long sentence divided after …བྱའོ། (over 70 syllables): confirm the cut, or merge back if it cannot be split sensibly (§2.5)",
+      "long sentence divided after …པས། (over 70 syllables): confirm the cut, or merge back if it cannot be split sensibly (§2.5)"
+    ],
+    "note": ""
+  },
+  {
+    "id": "s0066aa",
+    "text": "ཟས་ཡེ་ཤེས་ཀྱི་བདུད་རྩིས་སྙིང་གའི་ཧཱུྃ་ལྷ་ཐམས་ཅད་ཀྱི་ངོ་བོར་མཆོད་པའི་བསམ་པས་ལོངས་སྤྱོད།  ",
+    "syllables": 21,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0066ab",
+    "text": "ནུབ་མོ་ལྷར་སྣང་འོད་གསལ་གྱི་དབྱིངས་སུ་སྦྱངས་ཏེ་ཉལ།  ",
+    "syllables": 12,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0066b",
+    "text": "ཐོ་རངས་ལྷའི་ང་རྒྱལ་གྱིས་ལྡངས་ཏེ་ལམ་ཟབ་མོའི་རྣལ་འབྱོར་ལ་འཇུག་པར་བྱའོ།  །",
+    "syllables": 17,
+    "rule": "edit:split",
+    "labels": [
+      "plain",
+      "plain",
+      "final"
+    ],
+    "flags": [],
+    "note": ""
+  },
+  {
+    "id": "s0067",
+    "text": "ཞེས་པའང་ཉེར་མཁོའི་ཡན་ལག་ཏུ་ལུགས་འདི་ལ་ཚད་མར་གྱུར་པའི་གཞུང་ལས་བཏུས་ཏེ་བྱ་བྲལ་བ་མཉྫུ་གྷོ་ཥས་བྲིས་པའི་དགེ་བས་འགྲོ་ཀུན་དཔལ་ཧེ་རུ་ཀ་དགེས་པ་རྡོ་རྗེའི་གོ་འཕང་ཚེ་འདི་ཉིད་ལ་མངོན་དུ་བྱེད་པའི་རྒྱུར་གྱུར་ཅིག།    ། ། ༈",
+    "syllables": 51,
+    "rule": "colophon",
+    "labels": [
+      "colophon"
+    ],
+    "flags": [],
+    "note": ""
+  }
+]

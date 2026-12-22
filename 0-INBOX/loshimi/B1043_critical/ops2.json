@@ -1,0 +1,38 @@
+[
+  {
+    "op": "note",
+    "id": "s0028a",
+    "note": "the statement breaks off after དོན་སྣོད།; words seem to be missing (compare the end of the entry on རྔུལ་རྩ་ནག་པོ)"
+  },
+  {
+    "op": "note",
+    "id": "s0031",
+    "note": "a scribal note (…མ་དཔེ་ལ་མི་འདུག་མཆན།, \"not in the exemplar\") stands inside the running text"
+  },
+  {
+    "op": "note",
+    "id": "s0037",
+    "note": "the phrase མཁལ་རང་ལ་ཕན་མའི་རྩ looks disturbed; perhaps a gloss (…ལ་ཕན) copied into མཁལ་མའི་རྩ"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0033",
+      "s0034a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0034b",
+      "s0035a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0053b",
+      "s0054a"
+    ]
+  }
+]

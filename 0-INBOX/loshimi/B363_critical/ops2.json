@@ -1,0 +1,56 @@
+[
+  {
+    "op": "note",
+    "id": "s0024",
+    "note": "the double shad after ཚེའི་བར་ཆད་དང་ falls inside the sentence"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0005b",
+      "s0006a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0011b",
+      "s0012aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0019b",
+      "s0020aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0020b",
+      "s0021"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0026b",
+      "s0027a"
+    ]
+  }
+]

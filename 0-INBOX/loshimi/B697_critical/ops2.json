@@ -1,0 +1,47 @@
+[
+  {
+    "op": "note",
+    "id": "s0001",
+    "note": "the beginning of the title is missing (probably ཤེས་རབ་ཀྱི་ཕ་); the source starts with a tsheg"
+  },
+  {
+    "op": "note",
+    "id": "s0023",
+    "note": "the address to the disciples from here to …འབུལ་བར་ཞུ། is one long sentence, divided at clause ends"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0006b",
+      "s0007a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0013b",
+      "s0014"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0018b",
+      "s0019aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0030",
+      "s0031"
+    ]
+  }
+]

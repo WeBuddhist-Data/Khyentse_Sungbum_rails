@@ -1,0 +1,5166 @@
+{
+ "stamp": {
+  "bocritic": "0.0.1+ad36411e2147147606ac02bde1bc52a95a19fee4",
+  "boortho": "0.0.1+3c9c8e6601803125aebf91c2690855067bc599b8",
+  "taxonomy": "4",
+  "models": []
+ },
+ "sigla": [
+  "2020_json",
+  "2014_OCR",
+  "2014_json"
+ ],
+ "base": 0,
+ "families": [
+  [
+   "2020_json"
+  ],
+  [
+   "2014_OCR"
+  ],
+  [
+   "2014_json"
+  ]
+ ],
+ "text": "རྡོ་རྗེ་འཆང་མཁྱེན་རབ་བྱམས་པ་ངག་དབང་ལྷུན་གྲུབ་ནི།རྡོ་རྗེ་འཆང་མཁྱེན་རབ་བྱམས་པ་ངག་དབང་ལྷུན་གྲུབ་ནི།  འོད་གསལ་གྱི་ལྷ་གེམ་རྩེ་རྒྱལ་པོའི་རིགས་ལས།  བསྟན་པ་སྔ་དར་གྱི་དུས་སུ་ལོ་ཙཱ་བ་ལྕེ་ཛྙཱ་ན་སིདྡྷི་དང་།  ལྕེ་ཁྱི་འབྲུག་སོགས་དང་།  ཕྱི་དར་གྱི་དུས་སུ་དཔལ་ཞྭ་ལུ་གསེར་བསྐོང་གི་དགོན་སྡེ་འདེབས་པ་པོ་ལྕེ་བཙུན་ཤེས་རབ་འབྱུང་གནས་སོགས་མང་དུ་བྱོན་ཅིང་།  འགྲོ་མགོན་འཕགས་པ་རིན་པོ་ཆེས་ཞྭ་ལུ་ཁྲི་སྐོར་གྱི་བདག་པོར་དབང་བསྐུར་བ་དང་།  ས་སྐྱ་པ་དྷརྨ་ཕ་ལ་རཀྵི་ཏའི་སྐུ་ཞང་དུ་གྱུར་པས་ཞ་ལུ་སྐུ་ཞང་ཞེས་གྲགས་ཤིང་།  རྡོ་རྗེ་འཆང་མཁྱེན་རབ་ཆོས་རྗེ་སོགས་དམ་པ་དུ་མ་བྱོན་པའི་རིགས་ལས།  ཡབ་གྲུབ་པའི་དབང་ཕྱུག་སྐུ་ཞང་འཇམ་དབྱངས་དབང་པོ་དང་།  ཡུམ་ཁྲི་དཔོན་ཕོ་མདོ་བའི་བློན་རིགས་དཔོན་ཆེན་ཕྲེང་ལྷག་པའི་སྲས་མོ་གུ་རུ་སྒྲོལ་མ་གཉིས་ཀྱི་སྲས་སུ་ཆུ་བྱ་ཆོ་འཕྲུལ་ཟླ་བའི་དཀར་ཕྱོགས་ཀྱི་དགའ་བ་དང་པོའི་ནམ་ལངས།  རྒྱལ་ཕུར་གྱི་འགྲུབ་སྦྱོར་བཟང་པོ་འཆར་བའི་ཚེ་ཨ་ཞེས་པའི་སྒྲ་དང་བཅས་ཏེ་འཁྲུངས་མ་ཐག་ཁུ་བོ་མཁྱེན་རབ་བསྟན་འཛིན་བཟང་པོས་བྱིན་གྱིས་བརླབས།  རིམ་གྱིས་དབང་བསྐུར་བ་དང་།  དགེ་བསྙེན་གྱི་སྡོམ་པ་སྩལ་ནས་མཚན་ངག་དབང་རྒྱལ་མཚན་དུ་བཏགས།  དམ་པའི་རིགས་སད།  དགུང་ལོ་བདུན་པར་དཔལ་ནཱ་ལེནྡྲར་ཕེབས།  ཐུགས་གཉེར་གནང་བས་ཉིན་རེར་ཤོག་བུ་བཅུ་ལྷག་འཛིན་པ་སོགས་མཁྱེན་རབ་ཆེ།  ཆོས་སྲུང་གི་རྣམ་འཕྲུལ་མང་དུ་གཟིགས།  དགུང་ལོ་བརྒྱད་པར་གསུང་ངག་རིན་པོ་ཆེ་ཐོག་མར་གསན་པས་མཚོན་ཁུ་བོ་ལས་གསན་པ་རྒྱ་མཚོ་ལྟ་བུ་བཞེས།  བར་མ་རབ་བྱུང་སྩལ་ཞིང་མཚན་མཁྱེན་རབ་ངག་དབང་ལྷུན་གྲུབ་ཏུ་གསོལ།  ལྷག་པར་དགུང་ལོ་བཅུ་གཅིག་པར་ཡང་བསྐྱར་ལམ་འབྲས་གསན་པའི་རྒྱུ་དབང་སྐབས་བླ་མ་དགེས་པ་རྡོ་རྗེ་ཡབ་ཡུམ་དངོས་སུ་གཟིགས་ཤིང་།  དེ་ནས་བཟུང་བླ་མ་འདི་སངས་རྒྱས་དངོས་ཡིན་སྙམ་པ་ལས་ཁུ་བོ་དང་མི་ཕལ་པའི་སྣང་བ་སྐད་ཅིག་ཀྱང་མ་ཤར།  ལམ་ཟབ་གནང་སྐབས་བླ་མ་ས་ཆེན་དུ་གཟིགས།  སྤྱིར་ཡང་ཐུགས་ཉམས་དང་།  ངོ་མཚར་བའི་ལྟས་བསམ་གྱིས་མི་ཁྱབ་པ་བྱུང་།  དེ་དག་གི་བར་སྐབས་རྣམས་སུ་གཞུང་ཆེན་མོའི་གཟིགས་རྟོགས་དང་།  བསྙེན་སྒྲུབ་ཟུང་འབྲེལ་དུ་བསྐྱངས་པས་ཐོས་བསམ་སྒོམ་གསུམ་ལྷན་གཅིག་ཏུ་རྫོགས།  རིམ་གྱིས་བཀའ་ཆོས་ཀྱང་མང་དུ་གནང་།  རྗེ་དབོན་རིན་པོ་ཆེ་ལས་ལམ་འབྲས་གནང་སྐབས་སྤྲུལ་པའི་དཀྱིལ་འཁོར་དངོས་སུ་གཟིགས།  ཁུ་བོ་དང་།  གཅེན་ངོ་མཚར་བའི་ལྟས་དང་བཅས་གཞན་དོན་དུ་གཤེགས་ནས་དགོངས་རྫོགས་རྒྱ་ཆེར་གནང་།  དགུང་ལོ་ཉེར་གཅིག་པར་ཐམས་ཅད་མཁྱེན་པ་རོང་སྟོན་ཆེན་པོའི་ཆོས་ཀྱི་ཁྲི་ལ་ཞབས་བཀོད།  ལོ་དེར་རྩེ་གདོང་མཁན་ཆེན་བྱམས་པ་བསོད་ནམས་ལྷུན་གྲུབ་དང་།  ཐུབ་བསྟན་མཁན་པོ་ཆོས་དཀར་རྣམ་རྒྱལ་དཔོན་སློབ་སོགས་འདུས་པའི་སྤྱན་སྔར་བསྙེན་པར་རྫོགས་ཤིང་ཚུལ་ཁྲིམས་ཀྱི་ཕུང་པོ་ཡོངས་སུ་དག་པར་གྱུར།  ས་སྐྱ་གོང་དུ་ཕེབས་ཤིང་།  བདག་ཆེན་རིན་པོ་ཆེ་རྗེ་བཙུན་གྲགས་པའི་སྤྲུལ་པར་ཐུགས་ངེས་འདྲོངས།  རྟ་ནག་ཏུ་ངག་དབང་བསྟན་པའི་རྡོ་རྗེ་ལས་རྒྱུ་ལམ་གྱི་དབང་སོགས་གསན་ཅིང་།  ཁྱད་པར་སྒྲུབ་པ་ལུང་བྱིན་སྐབས།  བླ་མ་ཉིད་སྐུ་འོད་དང་གཟི་བརྗིད་ཤིན་ཏུ་ཆེ་བར་གཟིགས།  སྐུ་ཚེའི་ཚད་དང་སློབ་མའི་གཙོ་བོ་སོགས་ལུང་བསྟན་པ་རྣམས་ཐོག་ཏུ་ཁེལ།  ཤིང་སྟག་ལོར་ཞྭ་ལུ་མཁན་རིན་པོ་ཆེར་ལྷེ་མོས་གཞིས་ཀར་མགོན་པོ་ཆེ་ཆུང་སོགས་དང་།  ཁྱད་པར་མེ་འབྲུག་ལོ་ནང་རྗེ་ཉིད།  གནས་གསར་པ་ནམ་མཁའ་བསོད་ནམས་དབང་གི་རྒྱལ་པོ།  སྒེར་པ་རྗེ་དྲུང་བསྟན་འཛིན་ཕུན་ཚོགས་སོགས་འདུས་པ་ཉི་ཤུ་སྐོར་གྱིས་སློབ་བཤད་གསན།  སློབ་བཤད་གྲོལ་ནས་ཕྱག་དཔེ་རྣམས་ཉིད་ཆོས་ཀྱི་བདག་པོ་ཡིན་པས་བཤད་སྒྲུབ་འཕེལ་བར་མཛོད་ཅེས་གསུངས་ནས་གནང་བས་ལུང་བསྟན་གྱི་བདེན་པ་མངོན་དུ་གྱུར།  གོང་ས་རིན་པོ་ཆེས་ཀྱང་རྣམ་པ་ཀུན་ཏུ་ཐུགས་རྗེས་ལྷག་པར་སྐྱོངས།  ཐུགས་དམ་ཐུན་བཞིའི་རྣལ་འབྱོར་དང་།  ལྟ་བ་འཁོར་འདས་དབྱེར་མེད་ཀྱི་ཉམས་ལེན་དང་མ་བྲལ་བའི་ངང་།  འཁོར་ལོ་གསུམ་གྱི་མཛད་པ་སྤྱི་དང་།  ཁྱད་པར་ཡོངས་འཛིན་དམ་པ་ཉི་ཤུ་རྩ་ལྔ་ལས་བཞེས་པའི་ཟབ་ཆོས་རྣམས་བར་མ་ཆད་པར་སྩལ་ཏེ།  དེའང་ལམ་འབྲས་ཚར་ཉེར་ལྔ།  མཁའ་སྤྱོད་༧སོགས་ཁྲིད་དང་།  རྒྱུ་དབང་དྲུག་བརྒྱ་སྐོར།  ལམ་དབང་ལྔ་བརྒྱ་སྐོར།  ཕྲེང་བའི་དབང་བསྐུར་བ་ཚར་བཅུ་བདུན།  མཁའ་སྤྱོད་བྱིན་རླབས་དྲུག་བརྒྱ་སྐོར།  སྦྱོང་དཀྱིལ་ཚར་སུམ་བརྒྱ་སྐོར་སོགས་དབང་ཁྲིད་ལུང་གསུམ་བསམ་གྱིས་མི་ཁྱབ་པ་སྩལ་བའི་གྲུབ་འབྲས་ཞལ་སློབ་ས་སྐྱ་པ་ཀུན་དགའ་བཀྲ་ཤིས།  རྩེ་གདོང་འཇམ་དབྱངས་མཆེད།  ཞྭ་ལུ་མཁན་ཆེན།  དགའ་ལྡན་ཁྲི་པ་གཉིས།  རྡོར་བྲག་པད་ཕྲིན།  གཏེར་བདག་གླིང་པ།  གནས་གསར་པ་ནམ་མཁའ་བསོད་ནམས།  མཁྱེན་བརྩེ་རབ་བརྟན་སོགས་སྐྱེས་བུ་དུ་མ་དང་།  གཞན་ཡང་མངའ་རིས་ཁམས་སོག་ཡན་ཐམས་ཅད་དུ་ཁྱབ་ཅིང་།  ཁྱད་པར་རྨོར་ཆེན་གྱིས་ཆོས་བརྒྱུད་སྤེལ།  ཐུགས་དམ་གྱི་ལྷ་བསམ་གྱིས་མི་ཁྱབ་པ་ཞལ་གཟིགས།  རྣམ་སྲས་དང་རབ་བརྟན་མ་སོགས་བྲན་དུ་ཁོལ།  དེ་ལྟ་བུའི་མཛད་པ་བསམ་གྱིས་མི་ཁྱབ་པའི་ངང་།  དགུང་ལོ་དོན་གཅིག་པ་ཆུ་ལུག་སྣྲོན་ཟླ་བའི་དམར་ཕྱོགས་རྫོགས་པ་ལྔ་པའི་ཕྱི་མའི་ཐོ་རངས་སྐྱ་རིངས་འཆར་བ་ཙམ་གྱི་ཚེ་སྔ་སོར་ནས་ཕྱི་མཐའི་ཞལ་ཆེམས་ལྷུག་སྩོལ་དང་།  ངོ་མཚར་བའི་གཟིགས་སྣང་དང་ཆོ་འཕྲུལ་བསམ་གྱིས་མི་ཁྱབ་པའི་ངང་།  ནམ་མཁའ་ལས་མེ་ཏོག་སྣ་ལྔའི་ཆར་ཁ་བ་ལྟར་བབས་ཤིང་།  འཇའ་དཀར་པོ་མདུང་ཚུགས་སུ་ཟུག་པ་དང་།  ཁ་དོག་སྣ་ལྔ་པའི་འོད་ཀྱིས་བར་སྣང་ཐམས་ཅད་ཁྱབ་པ་དང་ལྷན་ཅིག་ཏུ།  སྐུ་དྲང་པོ།  ཞབས་སྐྱིལ་ཀྲུང་ཕྱེད་པ།  ཕྱག་གཉིས་གཡས་བདུད་འདུལ་དང་།  གཡོན་མཉམ་གཞག་གི་ཕྱག་རྒྱ་བཅས་ཏེ་མཁའ་སྤྱོད་ཆེན་པོར་གཤེགས་པའི་ཚེ།  ཟླ་བ་གཅིག་གི་བར་དུ་དེ་ལྟ་བུའི་ལྟས་རྒྱུན་མི་འཆད་པས་འགྲོ་བ་རྣམས་དད་པའི་ས་ལ་བཀོད་ཅིང་།  རྗེས་ཀྱི་སྒྲུབ་དགོས་རྣམས་དབོན་མཁྱེན་བརྩེ་རབ་བརྟན་མཆེད་ནས་ལྷུན་གྱིས་གྲུབ་པར་མཛད།  རྣམ་ཐར་རྒྱས་པ་དགུང་ལོ་རེ་དགུ་པ་ལྕགས་སྦྲུལ་ཧོར་ཟླ་དྲུག་པ་ཡན་རྗེ་ཉིད་ཀྱིས་མཛད་པའི་རྟོགས་ལྕེ་བཙུན་སེང་གེ་དབང་ཕྱུག་གི་བརྗོད་ཤེལ་དཀར་༡༨༤ཕྲེང་བ་དང་།  འཕྲོས་ཁ་༣༥སྐོང་རིགས་སྐལ་ལྡན་རྣ་བའི་བདུད་རྩི་ཞེས་དབོན་མཁྱེན་བརྩེའི་ཟིན་བྲིས་ལ་ལྕེ་རིགས་ས་མུ་དྲའི་མཚན་གྱིས་མཛད་པ་ལས་ཤེས་སོ།   །  ༈ བྱམས་པ་མགོན་པོ་འཕགས་པ་ཉེ་བར་འཁོར།  །རྒྱལ་བ་མཆོག་དབྱངས་དམ་པ་རྒྱ་གར་ཞབས།  །རོང་སྟོན་རྗེ་དང་ཁྱབ་བདག་རྡོ་རིང་མ།  །མཁའ་སྤྱོད་བཙུན་མོས་མངོན་སུམ་རྗེས་བཟུང་བ།  །སྔགས་འཆང་ཚར་ཆེན་ཡབ་སྲས་དངོས་སློབ།  སངས་རྒྱས་རིན་ཆེན་རྣམ་འཕྲུལ་ནི།  །ངག་གི་དབང་ཕྱུག་བྱམས་པ་ལྷུན་གྲུབ་སྟེ།  །དེ་ཡི་ཟློས་གར་ས་སྐྱའི་རིགས་སུ་འཁྲུངས།  །ཞེས་སོ། །    ། ། ༈",
+ "notes": [
+  {
+   "rows": [
+    0
+   ],
+   "start": 0,
+   "end": 48,
+   "readings": [
+    {
+     "text": "རྡོ་རྗེ་འཆང་མཁྱེན་རབ་བྱམས་པ་ངག་དབང་ལྷུན་གྲུབ་ནི།",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2020_json"
+      ],
+      "families": [
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "༄༅། །གྲྭ་ཐང་མཁན་ཆེན་ཀུན་དགའ་མཁྱེན་བརྩེ་ཕུན་ཚོགས་སོགས་རྩ་སློབ་ཀྱང་མང་བར་བྱོན། ལྷག་པར་གྲྭ་ཐང་དུ་རྒྱལ་བའི་བཀའ་འགྱུར་རིན་པོ་ཆེའི་ལུང་རྫོགས་པར་སྩལ་བས་ཀུན་དགའ་\nམཁྱེན་བརྩེ་ཕུན་ཚོགས་ཀྱིས་རྒྱུན་བསྐྱངས་པའི་བཀའ་དྲིན་གྱིས་དེང་སང་བར་དུ་ལུང་རྒྱུན་རྣམ་པར་དག་པ་འདི་བྱུང་ཞིང་། མདོར་ན་དགུང་གྲངས་དྲུག་ཅུ་རྩ་བདུན་པ་རྒྱལ་བ་ཞེས་པ་ཤིང་ཕོ་རྟའི་ལོའི་\nསྨིན་ཟླའི་ཚེས་བཞིར་ཞི་བ་ཆེན་པོར་ཐུགས་གཞོལ་བའི་བར་དེ་སྲིད་དུ་བསྟན་པ་སེམས་ཅན་གྱི་དོན་རྒྱ་ཆེར་མཛད་པའི་ཚུལ་རྣམས་རྗེ་རང་ཉིད་ཀྱི་རྣམ་ཐར་ཞལ་གསུང་མ་དང་། མཇུག་ཕྲན་བུ་ངག་\nདབང་མཁྱེན་བརྩེ་ཕུན་ཚོགས་ཀྱིས་ཁ་བསྐང་བ་ཡིད་འཕྲོག་དད་པའི་ཤིང་རྟ་ལས་ཤེས་པར་བྱའོ།། ༈ །།",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "divergent"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2014_OCR"
+      ],
+      "families": [
+       [
+        "2014_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 99.56204379562044,
+        "raw": null
+       }
+      ],
+      "combined": 33.187347931873475,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": "divergent"
+    },
+    {
+     "text": "",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "deletion"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2014_json"
+      ],
+      "families": [
+       [
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": null,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": [
+       "validity"
+      ]
+     },
+     "support": 33.33333333333333,
+     "difference_class": "deletion"
+    }
+   ],
+   "tag": "weighed/exact_tie",
+   "weighing": {
+    "confidence": 33.38206627680312,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": true,
+   "difference_class": "divergent"
+  },
+  {
+   "rows": [
+    13
+   ],
+   "start": 95,
+   "end": 98,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    20
+   ],
+   "start": 121,
+   "end": 126,
+   "readings": [
+    {
+     "text": "རྒྱལ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "རྒྱལ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    24
+   ],
+   "start": 138,
+   "end": 141,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    40
+   ],
+   "start": 193,
+   "end": 196,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    46
+   ],
+   "start": 218,
+   "end": 221,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    66
+   ],
+   "start": 296,
+   "end": 299,
+   "readings": [
+    {
+     "text": "རབ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "རབ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    74
+   ],
+   "start": 329,
+   "end": 332,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    93
+   ],
+   "start": 402,
+   "end": 405,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    98
+   ],
+   "start": 418,
+   "end": 420,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཕ་",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "sanskrit"
+     ],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "sanskrit"
+    }
+   ],
+   "tag": "rule/sanskrit_majority",
+   "weighing": null,
+   "rules_used": [
+    {
+     "rule": "sanskrit_majority",
+     "reference": "family votes 2 to 1",
+     "source": "པ",
+     "target": "ཕ"
+    }
+   ],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "sanskrit"
+  },
+  {
+   "rows": [
+    111
+   ],
+   "start": 461,
+   "end": 465,
+   "readings": [
+    {
+     "text": "ཞེས་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཞེས་\n\f\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "ཞེས་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    114
+   ],
+   "start": 474,
+   "end": 477,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    131
+   ],
+   "start": 537,
+   "end": 540,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    144
+   ],
+   "start": 588,
+   "end": 591,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    152
+   ],
+   "start": 620,
+   "end": 625,
+   "readings": [
+    {
+     "text": "རིགས་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "རིགས་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    183
+   ],
+   "start": 740,
+   "end": 743,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    196
+   ],
+   "start": 792,
+   "end": 796,
+   "readings": [
+    {
+     "text": "པའི་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "པའི་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    215
+   ],
+   "start": 870,
+   "end": 873,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    222
+   ],
+   "start": 897,
+   "end": 900,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    235
+   ],
+   "start": 948,
+   "end": 951,
+   "readings": [
+    {
+     "text": "དུ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "དུ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    237
+   ],
+   "start": 955,
+   "end": 958,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "༑ ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    242
+   ],
+   "start": 972,
+   "end": 975,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    251
+   ],
+   "start": 1009,
+   "end": 1012,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    268
+   ],
+   "start": 1075,
+   "end": 1078,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    274
+   ],
+   "start": 1100,
+   "end": 1103,
+   "readings": [
+    {
+     "text": "མང་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "མང་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    277
+   ],
+   "start": 1111,
+   "end": 1114,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    302
+   ],
+   "start": 1201,
+   "end": 1204,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    316
+   ],
+   "start": 1255,
+   "end": 1258,
+   "readings": [
+    {
+     "text": "ཏུ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཏུ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    318
+   ],
+   "start": 1262,
+   "end": 1265,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "༑ ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    347
+   ],
+   "start": 1376,
+   "end": 1379,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    356
+   ],
+   "start": 1408,
+   "end": 1413,
+   "readings": [
+    {
+     "text": "དངོས་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "དངོས་\n\f\n༄༅། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "yig_mgo"
+    },
+    {
+     "text": "དངོས་\n༄༅།  །",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "yig_mgo"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "yig_mgo"
+  },
+  {
+   "rows": [
+    374
+   ],
+   "start": 1467,
+   "end": 1470,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    385
+   ],
+   "start": 1504,
+   "end": 1507,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    391
+   ],
+   "start": 1528,
+   "end": 1531,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    398
+   ],
+   "start": 1555,
+   "end": 1558,
+   "readings": [
+    {
+     "text": "མི་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "མི་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    402
+   ],
+   "start": 1569,
+   "end": 1572,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    416
+   ],
+   "start": 1626,
+   "end": 1629,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    432
+   ],
+   "start": 1699,
+   "end": 1702,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    436
+   ],
+   "start": 1715,
+   "end": 1719,
+   "readings": [
+    {
+     "text": "ཆོས་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཆོས་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    441
+   ],
+   "start": 1733,
+   "end": 1736,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    459
+   ],
+   "start": 1809,
+   "end": 1812,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    462
+   ],
+   "start": 1818,
+   "end": 1824,
+   "readings": [
+    {
+     "text": "དང།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "དང་། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    },
+    {
+     "text": "དང་།  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    474
+   ],
+   "start": 1868,
+   "end": 1871,
+   "readings": [
+    {
+     "text": "ནས་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ནས་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    480
+   ],
+   "start": 1895,
+   "end": 1898,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    500
+   ],
+   "start": 1973,
+   "end": 1976,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    513
+   ],
+   "start": 2026,
+   "end": 2032,
+   "readings": [
+    {
+     "text": "དང།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "དང་།\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    },
+    {
+     "text": "དང་།  \n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    543
+   ],
+   "start": 2156,
+   "end": 2159,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    549
+   ],
+   "start": 2177,
+   "end": 2184,
+   "readings": [
+    {
+     "text": "ཤིང།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཤིང་། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    },
+    {
+     "text": "ཤིང་།  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    552
+   ],
+   "start": 2192,
+   "end": 2196,
+   "readings": [
+    {
+     "text": "རིན་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "རིན་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    564
+   ],
+   "start": 2244,
+   "end": 2247,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    582
+   ],
+   "start": 2312,
+   "end": 2315,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    590
+   ],
+   "start": 2343,
+   "end": 2346,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    595
+   ],
+   "start": 2359,
+   "end": 2363,
+   "readings": [
+    {
+     "text": "འོད་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "འོད་\n\f\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "འོད་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    604
+   ],
+   "start": 2394,
+   "end": 2397,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    621
+   ],
+   "start": 2459,
+   "end": 2462,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    638
+   ],
+   "start": 2522,
+   "end": 2526,
+   "readings": [
+    {
+     "text": "ཆུང་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཆུང་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    641
+   ],
+   "start": 2534,
+   "end": 2537,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    650
+   ],
+   "start": 2566,
+   "end": 2569,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    662
+   ],
+   "start": 2609,
+   "end": 2612,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    679
+   ],
+   "start": 2680,
+   "end": 2684,
+   "readings": [
+    {
+     "text": "བཤད་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "བཤད་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    681
+   ],
+   "start": 2687,
+   "end": 2690,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "༑ ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    714
+   ],
+   "start": 2821,
+   "end": 2824,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    718
+   ],
+   "start": 2834,
+   "end": 2837,
+   "readings": [
+    {
+     "text": "པོ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "པོ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    730
+   ],
+   "start": 2881,
+   "end": 2884,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    738
+   ],
+   "start": 2915,
+   "end": 2918,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    753
+   ],
+   "start": 2970,
+   "end": 2973,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    759
+   ],
+   "start": 2994,
+   "end": 2996,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "པ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    762
+   ],
+   "start": 3004,
+   "end": 3007,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    785
+   ],
+   "start": 3082,
+   "end": 3085,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    792
+   ],
+   "start": 3107,
+   "end": 3110,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    798
+   ],
+   "start": 3134,
+   "end": 3137,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    802
+   ],
+   "start": 3151,
+   "end": 3156,
+   "readings": [
+    {
+     "text": "བརྒྱ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "བརྒྱ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    804
+   ],
+   "start": 3160,
+   "end": 3163,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "༑ ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    810
+   ],
+   "start": 3182,
+   "end": 3185,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    819
+   ],
+   "start": 3217,
+   "end": 3220,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    827
+   ],
+   "start": 3254,
+   "end": 3257,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    841
+   ],
+   "start": 3318,
+   "end": 3321,
+   "readings": [
+    {
+     "text": "མི་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "མི་\n\f\n༄༅། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "yig_mgo"
+    },
+    {
+     "text": "མི་\n༄༅།  །",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "yig_mgo"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "yig_mgo"
+  },
+  {
+   "rows": [
+    857
+   ],
+   "start": 3376,
+   "end": 3379,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    863
+   ],
+   "start": 3402,
+   "end": 3405,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    868
+   ],
+   "start": 3418,
+   "end": 3421,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    874
+   ],
+   "start": 3439,
+   "end": 3442,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    879
+   ],
+   "start": 3458,
+   "end": 3466,
+   "readings": [
+    {
+     "text": "།  གཏེར་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། གཏེར་\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  གཏེར་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    883
+   ],
+   "start": 3476,
+   "end": 3479,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    891
+   ],
+   "start": 3504,
+   "end": 3507,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    902
+   ],
+   "start": 3548,
+   "end": 3551,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    915
+   ],
+   "start": 3595,
+   "end": 3598,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    918
+   ],
+   "start": 3605,
+   "end": 3610,
+   "readings": [
+    {
+     "text": "རྨོར་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "རྨོར་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    924
+   ],
+   "start": 3634,
+   "end": 3637,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    936
+   ],
+   "start": 3678,
+   "end": 3681,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    947
+   ],
+   "start": 3717,
+   "end": 3720,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    959
+   ],
+   "start": 3760,
+   "end": 3768,
+   "readings": [
+    {
+     "text": "།  དགུང་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། དགུང་\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  དགུང་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    996
+   ],
+   "start": 3907,
+   "end": 3910,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1002
+   ],
+   "start": 3931,
+   "end": 3934,
+   "readings": [
+    {
+     "text": "དང་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "དང་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1010
+   ],
+   "start": 3963,
+   "end": 3969,
+   "readings": [
+    {
+     "text": "ངང་།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 66.66666666666666,
+      "supporters": [
+       "2020_json",
+       "2014_json"
+      ],
+      "families": [
+       [
+        "2020_json"
+       ],
+       [
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 66.66666666666666,
+      "abstained": []
+     },
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "དང་། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "unfolded_1to1"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2014_OCR"
+      ],
+      "families": [
+       [
+        "2014_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": "unfolded_1to1"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 66.66666666666667,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "unfolded_1to1"
+  },
+  {
+   "rows": [
+    1024
+   ],
+   "start": 4013,
+   "end": 4016,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1034
+   ],
+   "start": 4049,
+   "end": 4052,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1044
+   ],
+   "start": 4084,
+   "end": 4088,
+   "readings": [
+    {
+     "text": "ཐམས་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ཐམས་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1052
+   ],
+   "start": 4110,
+   "end": 4113,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1056
+   ],
+   "start": 4123,
+   "end": 4126,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1062
+   ],
+   "start": 4147,
+   "end": 4150,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1069
+   ],
+   "start": 4176,
+   "end": 4179,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1085
+   ],
+   "start": 4240,
+   "end": 4246,
+   "readings": [
+    {
+     "text": "།  ཟླ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། ཟླ་\n\f\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  ཟླ་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1108
+   ],
+   "start": 4325,
+   "end": 4328,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1126
+   ],
+   "start": 4406,
+   "end": 4409,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  \n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1155
+   ],
+   "start": 4520,
+   "end": 4523,
+   "readings": [
+    {
+     "text": "གི་",
+     "sigla": [
+      "2020_json",
+      "2014_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "གི ",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    1162
+   ],
+   "start": 4550,
+   "end": 4553,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1168
+   ],
+   "start": 4577,
+   "end": 4581,
+   "readings": [
+    {
+     "text": "ལྡན་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ལྡན་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1192
+   ],
+   "start": 4673,
+   "end": 4682,
+   "readings": [
+    {
+     "text": "།   །  ༈ ",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། ༈ །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    },
+    {
+     "text": "།  ༈  །",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    1202
+   ],
+   "start": 4714,
+   "end": 4718,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1208
+   ],
+   "start": 4739,
+   "end": 4741,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "པ་\n",
+     "sigla": [
+      "2014_OCR",
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1212
+   ],
+   "start": 4751,
+   "end": 4755,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1222
+   ],
+   "start": 4788,
+   "end": 4792,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1232
+   ],
+   "start": 4831,
+   "end": 4835,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1241
+   ],
+   "start": 4867,
+   "end": 4870,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1249
+   ],
+   "start": 4899,
+   "end": 4906,
+   "readings": [
+    {
+     "text": "།  །ངག་",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། །ངག་\n",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  །ངག་\n",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1258
+   ],
+   "start": 4938,
+   "end": 4942,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1268
+   ],
+   "start": 4978,
+   "end": 4982,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "2020_json",
+      "2014_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    1271
+   ],
+   "start": 4988,
+   "end": 5000,
+   "readings": [
+    {
+     "text": "།།    །། ༈",
+     "sigla": [
+      "2020_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2020_json"
+      ],
+      "families": [
+       [
+        "2020_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": null,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": [
+       "validity"
+      ]
+     },
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "།། ༈ །།མཁས་གྲུབ་གཙང་མ་ཤངས་སྟོན་ནི། ཁོང་སྐྱ་སྤང་ཁ་ཞེས་པར། སྕ་རྭ་སྟོན་དཀོན་མཆོག་\nདཔལ་བཟང་དང་། ཡུམ་ཛེ་དགེ་ཞེས་པའི་སྲས་སུ་འཁྲུངས། ཆུང་ངུ་ནས་བྱིས་པའི་སྤྱོད་པ་ལས་འདས་པའི་བག་ཆགས་བཟང་པོ་གསལ་བར་སད། དགུང་ལོ་བརྒྱད་དགུ་ནས་འབྲི་ཀློག་བསླབ།",
+     "sigla": [
+      "2014_OCR"
+     ],
+     "classes": [
+      "divergent"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2014_OCR"
+      ],
+      "families": [
+       [
+        "2014_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 98.88888888888889,
+        "raw": null
+       }
+      ],
+      "combined": 32.962962962962955,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": "divergent"
+    },
+    {
+     "text": "།།  ༈  །།",
+     "sigla": [
+      "2014_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2014_json"
+      ],
+      "families": [
+       [
+        "2014_json"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": null,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": [
+       "validity"
+      ]
+     },
+     "support": 33.33333333333333,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "weighed/exact_tie",
+   "weighing": {
+    "confidence": 33.457249070631974,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": true,
+   "difference_class": "divergent"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": "0-INBOX/critical_editions/B653/B653_critical.txt",
+  "raw_sha256": "4a891c14c1560eaf636539f6962ea9ce9b90b2c0b1e09576fe6ecf25e09105a9",
+  "raw_chars": 4456,
+  "genre": "instruction",
+  "normalized": true,
+  "normalizer": "botok_rs.normalize_corpus",
+  "botok_rs_version": "0.2.0",
+  "strip_control": true,
+  "segmented_source": "0-INBOX/loshimi/B653_critical/source.normalized.txt",
+  "normalized_sha256": "c0fec022bb3b42f80f0f5548ee0595b39569eb37744d173fbf4ac9076b8f567a",
+  "normalized_chars": 4451
+}

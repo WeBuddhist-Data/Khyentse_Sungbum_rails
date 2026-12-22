@@ -1,0 +1,112 @@
+[
+  {
+    "op": "note",
+    "id": "s0001a",
+    "note": "the opening phrase is written twice in the source"
+  },
+  {
+    "op": "note",
+    "id": "s0015aa",
+    "note": "list of teachings given and of disciples, divided between items; the numeral ༧ after མཁའ་སྤྱོད is unexplained"
+  },
+  {
+    "op": "note",
+    "id": "s0020b",
+    "note": "the wording (…རྟོགས་ལྕེ་བཙུན་སེང་གེ་དབང་ཕྱུག་གི་བརྗོད…) looks like a gloss inserted into the title; the numerals ༡༨༤ and ༣༥ are unexplained (page numbers?)"
+  },
+  {
+    "op": "note",
+    "id": "s0022a",
+    "note": "closing verse of eight lines, divided 4 + 4"
+  },
+  {
+    "op": "note",
+    "id": "s0023",
+    "note": "this line is one or two syllables shorter than the others in the verse"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0001b",
+      "s0002"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0004b",
+      "s0005aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0005b",
+      "s0006aaaaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0007b",
+      "s0008aaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0009b",
+      "s0010a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0013b",
+      "s0014"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0015b",
+      "s0016aaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0018b",
+      "s0019a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0020b",
+      "s0021"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0022b",
+      "s0023",
+      "s0024"
+    ]
+  }
+]

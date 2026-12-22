@@ -1,0 +1,19 @@
+note	start	end	tag	confidence	class	proposed	proposed_sigla	other_readings	context
+2	690	696	weighed/low_confidence	56	unfolded_1to1	ལ༤༢།  	tsadra 2014_json 2020_json	ལོ། ། (1977_OCR) | ལ༤༢།  (2014_OCR)	ི་བསྟན་བཅོས་གཏམ་ཚོགས་ཀྱི་སྐོར་ལ༤༢།  བློ་གསལ་རི་བོང་གི་རྟོགས་བརྗོད།
+5	825	838	weighed/low_confidence	44	homophone_strict	སོ༦༣།   །  ༈ 	tsadra 2020_json	སོ། ༈ ། (1977_OCR) | སོ༦༣། ༈ ། (2014_OCR) | སོ༦༣།  ༈  ། (2014_json)	ོམ་བཞི་དྲི་མ་མེད་པའི་གཏམ་རྣམས་སོ༦༣།   །  ༈ གཉིས་པ་བསྟོད་ཚོགས་ཀྱི་སྐོར་ལ། 
+6	1293	1311	weighed/low_confidence	44	homophone_strict	རྣམས་སོ༣༦།   །  ༈ 	tsadra 2020_json	"རྣམས་
+
+སོ། ༈ ། (1977_OCR) | རྣམས་སོ༣༦། ༈ ། (2014_OCR) | རྣམས་སོ༣༦།  ༈  ། (2014_json)"	་ལ་བསྔགས་པ་མེ་ཏོག་གི་སྐྱེད་ཚལ་རྣམས་སོ༣༦།   །  ༈ གསུམ་པ་ཞལ་གདམས་དྲིས་ལེན་སོགས་ཀ
+7	1759	1772	weighed/low_confidence	44	homophone_strict	སོ༥༥།   །  ༈ 	tsadra 2020_json	སོ། ༈ ། (1977_OCR) | སོ༥༥། ༈ ། (2014_OCR) | སོ༥༥།  ༈  ། (2014_json)	མས་དང་ཡེ་ཤེས་ཀྱི་དྲིས་ལན་རྣམས་སོ༥༥།   །  ༈ བཞི་པ་ཁྱད་པར་ནང་གི་བསྟན་བཅོས་ས
+9	2158	2171	weighed/low_confidence	44	homophone_strict	སོ༣༨།   །  ༈ 	tsadra 2020_json	"སོ། ༈ ། (1977_OCR) | སོ༣༨། ༈ །
+
+༄༅། ། (2014_OCR) | སོ༣༨།  ༈  །
+༄༅།  ། (2014_json)"	ིན་ཆེན་སྤུངས་པའི་རི་རྒྱལ་རྣམས་སོ༣༨།   །  ༈ ལྔ་པ་ཆོས་སྲུང་གི་དབང་ཆོག་དང་ཕྲ
+11	2443	2451	weighed/low_confidence	44	homophone_strict	སོ༣༨།  །	tsadra 2020_json	"སོ།
+
+ (1977_OCR) | སོ ༣༨།  (2014_OCR) | སོ༣༨།   (2014_json)"	་སྐོང་གསོ་རོ་ལངས་ཐལ་བྱེད་རྣམས་སོ༣༨།  །དྲུག་པ་ཚོགས་གསོག་མཆོད་སྦྱིན་གྱ
+12	2623	2636	weighed/low_confidence	44	homophone_strict	སོ༣༠།   །  ༈ 	tsadra 2020_json	སོ། ༈ ། (1977_OCR) | སོ ༣༠། ༈ ། (2014_OCR) | སོ༣༠།  ༈  ། (2014_json)	ཀུན་ཏུ་བཟང་པོའི་དགའ་སྟོན་རྣམས་སོ༣༠།   །  ༈ བདུན་པ་གསང་བ་དེ་ཁོ་ན་ཉིད་ཀྱི་བ
+14	2947	2960	weighed/low_confidence	44	homophone_strict	སོ༦༤།   །  ༈ 	tsadra 2020_json	སོ། ༈ ། (1977_OCR) | སོ ༦༤། ༈ ། (2014_OCR) | སོ༦༤།  ༈  ། (2014_json)	་དོན་ཁྲིད་རིན་ཆེན་གྲུ་བོ་རྣམས་སོ༦༤།   །  ༈ བརྒྱད་པ་གསང་བ་བླ་ན་མེད་པའི་ཆ་ལ
+18	3594	3600	weighed/low_confidence	56	homophone_strict	༢༥མཛད་	tsadra 2014_json 2020_json	མཛད་ (1977_OCR) | ༣༥མཛད་ (2014_OCR)	མས་པ་ལྡན་སྒོམ་ཆོས་ཀྱི་གྲགས་པས་༢༥མཛད་པ་རྣམས་སོ།  །འཇ༷མ་པའི་དབྱང༷ས་ད
+19	3638	3645	weighed/low_confidence	41	unfolded_1to1	མཁྱེ༷ན་	tsadra 2020_json	མཁྱེན་ (1977_OCR) | མཁྱེེ༷ན་ (2014_OCR) | མཁྱེ༷ན་ (2014_json)	ོ།  །འཇ༷མ་པའི་དབྱང༷ས་དངོས་ཀུན་མཁྱེ༷ན་ཆེའི།  །གསུང་རབ་བཞེངས་པའི་ལེགས
+20	3775	3787	weighed/low_confidence	44	case_marker/change	བ་ཏུ།   །  ༈	tsadra 2020_json	བ (1977_OCR) | བ་ཏུ།  (2014_OCR) | བ་ཏུ།  ༈  ། (2014_json)	ར་ཕྱིན་ཤོག  །སརྦ་དཱ་ཤྲི་ཡེ་བྷ་བ་ཏུ།   །  ༈

@@ -1,0 +1,65 @@
+[
+  {
+    "op": "note",
+    "id": "s0024a",
+    "note": "two verses given only by their opening words"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0005b",
+      "s0006a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0011",
+      "s0012aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0012b",
+      "s0013a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0015",
+      "s0016a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0018",
+      "s0019a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0026b",
+      "s0027",
+      "s0028aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0029b",
+      "s0030"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0033",
+      "s0034",
+      "s0035"
+    ]
+  }
+]

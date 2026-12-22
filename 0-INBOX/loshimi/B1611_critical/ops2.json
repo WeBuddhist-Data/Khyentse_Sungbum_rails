@@ -1,0 +1,81 @@
+[
+  {
+    "op": "note",
+    "id": "s0001aaa",
+    "note": "taken as the title of the letter/statement (§3)"
+  },
+  {
+    "op": "note",
+    "id": "s0007b",
+    "note": "74 syllables without an internal shad; it cannot be divided"
+  },
+  {
+    "op": "note",
+    "id": "s0018aaaab",
+    "note": "numbered list, one item per segment; it is unclear whether each numeral belongs to the item before or after it (kept with the item after)"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0001b",
+      "s0002"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0003b",
+      "s0004a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0011b",
+      "s0012a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0012b",
+      "s0013a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0013b",
+      "s0014aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0020b",
+      "s0021"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0024b",
+      "s0025a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0026b",
+      "s0027",
+      "s0028a"
+    ]
+  }
+]

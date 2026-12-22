@@ -9,7 +9,8 @@ Subcommands
   check     validate a draft or final segment file against its source
   finalize  check, then write the deliverables: a JSON list of {text, note?}
             and a markdown file with one segment per paragraph (segments
-            separated by a blank line, i.e. two line breaks)
+            separated by a blank line, i.e. two line breaks; the spaces at the
+            edges of a segment are kept)
 
 Normalisation comes first. `draft` runs `normalize_corpus` from botok-rs
 (https://github.com/WeBuddhist/botok-rs) on the source and writes the result to
@@ -674,25 +675,30 @@ def write_json(path: Path, data):
 
 
 BLANK_LINE_RE = re.compile(r"\n[ \t\u00a0]*\n")
+# Whitespace at a segment's edge that includes a line break (only possible with
+# --no-normalize: normalize_corpus joins the line breaks).
+EDGE_BREAK_RE = re.compile(r"\A\s*[\r\n]|[\r\n]\s*\Z")
 
 
 def segments_md(segs: list[dict]) -> str:
-    """The segmented markdown deliverable: each segment's text with its
-    surrounding whitespace trimmed, segments separated by exactly two line
-    breaks (one blank line), ending in one newline. Splitting the body on
-    "\\n\\n" gives the segments back in order. Notes are not included (they
-    stay in the JSON). A segment holding a blank line of its own would be read
-    as two segments, so it is refused."""
+    """The segmented markdown deliverable: each segment's text as it stands,
+    leading and trailing spaces kept (NOT trimmed), segments separated by
+    exactly two line breaks (one blank line), ending in one newline. Dropping
+    that last newline and splitting on "\\n\\n" gives the segments back in
+    order. The one exception is a line break at a segment's edge (possible only
+    with --no-normalize): it would blur the separator, so it is dropped. Notes
+    are not included (they stay in the JSON). A segment holding a blank line of
+    its own would be read as two segments, so it is refused."""
     paras = []
     for i, s in enumerate(segs):
-        t = s["text"].strip()
+        t = EDGE_BREAK_RE.sub("", s["text"])
         if BLANK_LINE_RE.search(t):
             raise SystemExit(f"segment {i} contains a blank line, which the markdown file would read as a "
                              f"segment break: …{t[:40]!r}…; split it with an op or remove the blank line "
                              "in normalisation")
         paras.append(t)
     md = "\n\n".join(paras) + "\n"
-    if md.rstrip("\n").split("\n\n") != paras:
+    if md[:-1].split("\n\n") != paras:
         raise SystemExit("markdown round-trip failed: splitting on blank lines does not give the segments back")
     return md
 

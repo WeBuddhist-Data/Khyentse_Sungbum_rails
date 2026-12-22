@@ -1,0 +1,41 @@
+[
+  {
+    "op": "note",
+    "id": "s0010",
+    "note": "འདིལ་གཉིས།: probably འདི་ལ་གཉིས།"
+  },
+  {
+    "op": "note",
+    "id": "s0063",
+    "note": "long colophon without an internal shad; it cannot be divided"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0018",
+      "s0019"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0030",
+      "s0031"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0055",
+      "s0056",
+      "s0057"
+    ]
+  }
+]

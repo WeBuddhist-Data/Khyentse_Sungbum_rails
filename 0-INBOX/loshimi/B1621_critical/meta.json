@@ -1,0 +1,13 @@
+{
+  "source": "0-INBOX/critical_editions/B1621/B1621_critical.txt",
+  "raw_sha256": "e2f45a1ab3ef145edf67cfb4fbe3fde5cfc97f05e5fef40bdf726760c7bfc346",
+  "raw_chars": 3787,
+  "genre": "catalogue",
+  "normalized": true,
+  "normalizer": "botok_rs.normalize_corpus",
+  "botok_rs_version": "0.2.0",
+  "strip_control": true,
+  "segmented_source": "0-INBOX/loshimi/B1621_critical/source.normalized.txt",
+  "normalized_sha256": "89a9c9cec4fe674addd02c293d514929330347f300db4600d9e25da6fb7e6c8d",
+  "normalized_chars": 3782
+}

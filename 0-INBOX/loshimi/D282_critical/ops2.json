@@ -1,0 +1,86 @@
+[
+  {
+    "op": "note",
+    "id": "s0002",
+    "note": "the figures ༡–༧ before the homage are unexplained"
+  },
+  {
+    "op": "note",
+    "id": "s0050",
+    "note": "long sentence, no sensible split"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008",
+      "s0009"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0014",
+      "s0015"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0016",
+      "s0017",
+      "s0018",
+      "s0019",
+      "s0020",
+      "s0021"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0023",
+      "s0024"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0026",
+      "s0027"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0030",
+      "s0031"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0042",
+      "s0043"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0047",
+      "s0048"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0054",
+      "s0055a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0061",
+      "s0062"
+    ]
+  }
+]

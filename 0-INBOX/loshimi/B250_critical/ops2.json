@@ -1,0 +1,19 @@
+[
+  {
+    "op": "note",
+    "id": "s0001",
+    "note": "the source has no title; the text begins directly"
+  },
+  {
+    "op": "note",
+    "id": "s0005b",
+    "note": "one sentence of 71 syllables; no sensible split"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0005b",
+      "s0006"
+    ]
+  }
+]

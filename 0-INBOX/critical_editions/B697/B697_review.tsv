@@ -1,0 +1,8 @@
+note	start	end	tag	confidence	class	proposed	proposed_sigla	other_readings	context
+1	0	1	weighed/support_tie	42	divergent	་	1977_OCR 2014_OCR	༄༅། །ཤེས་རབ་ཀྱི་ཕ་ (tsadra 2020_json) | །ཤེས་རབ་ཀྱི་ཕ་ (1919_OCR) | ཤེས་རབ་ཀྱིས་ (2014_json)	་རོལ་ཏུ་ཕྱིན་མ་དཀར་མོའི་རྗེས་སུ
+2	463	468	weighed/support_tie	42	visual_ocr_confusion	། ཉེ་	1977_OCR 2014_OCR	།  ཉེ་ (tsadra 2014_json 2020_json) | ། ཉོ་ (1919_OCR)	ཡོན་སྔོན་དུ་འགྲོ་བའི་ཉེར་སྤྱོད། ཉེ་ལོགས་ཅི་བདེ་བར་སློབ་མ་ལ་དགོས་པ
+8	1615	1625	weighed/support_tie	37	divergent	། བྷཎྜེ་ར་	1919_OCR	།  གྷཎྜེར་ (tsadra 2014_json 2020_json) | ། གྷཎྜེ་ར་ (1977_OCR) | ། གྷཎྜེར་ (2014_OCR)	ུ་པུཥྤཾ་ནས་ཤཔྡའི་བར་སྦྱར་བ་དང་། བྷཎྜེ་ར་ཎི་ཏས་མཆོད།  བསྟོད་པ་རྒྱས་པར་ར
+9	1804	1810	weighed/exact_tie	33	unfolded_1to1	། མཚན་	1919_OCR	"།  བཅོམ་ (tsadra 2020_json) | ། བཅོམ་ (1977_OCR) | །
+བཅོམ་ (2014_OCR) | །  
+བཅོམ་ (2014_json)"	ར་དང་།  གོང་ལྟར་མཆོད་ཅིང་བསྟོད། མཚན་ལྡན་འདས་མས་བདག་དང་སོགས་འདོད་དོ
+13	3429	3438	weighed/low_confidence	54	divergent	མཧཱ་པཎྜི་	tsadra 2014_OCR 2014_json 2020_json	མ་ཧཱ་པ་ཎི་ (1919_OCR) | མ་ཧཱ་པཎྜི་ (1977_OCR)	ེར་རྒྱས་གྱུར་ཅིག  །ཅེས་ཐར་རྩེ་མཧཱ་པཎྜི་ཏ་ནམ་མཁའ་དཔལ་བཟང་པོའི་གསུང་རབ་

@@ -1,0 +1,13 @@
+{
+  "source": "0-INBOX/critical_editions/B353.20/B353.20_critical.txt",
+  "raw_sha256": "4aba2a47c71bb0e8cc5d0368a149dbf6acb1df8d9a28300f60373f9d23c2cf21",
+  "raw_chars": 3395,
+  "genre": "commentary",
+  "normalized": true,
+  "normalizer": "botok_rs.normalize_corpus",
+  "botok_rs_version": "0.2.0",
+  "strip_control": true,
+  "segmented_source": "0-INBOX/loshimi/B353.20_critical/source.normalized.txt",
+  "normalized_sha256": "4aba2a47c71bb0e8cc5d0368a149dbf6acb1df8d9a28300f60373f9d23c2cf21",
+  "normalized_chars": 3395
+}
