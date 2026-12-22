@@ -1,0 +1,6 @@
+note	start	end	tag	confidence	class	proposed	proposed_sigla	other_readings	context
+3	266	275	weighed/low_confidence	50	case_marker/change	དྲུག་བློ་	tsadra 2020_json	"དྲུག་ཅེས་བློ་ (1919_OCR) | དྲུག་བློ་
+
+ (2014_OCR) | དྲུག་བློ་
+ (2014_json)"	གས་མེད་པའི་ཐུགས་བཅུད་ཁྲིད་ཆེན་དྲུག་བློ་སྦྱོང་དོན་འདུན་མ་ཅེས།  རྟེན་འབ
+13	4435	4456	weighed/low_confidence	50	deletion	། མངྒ་ལཾ།།    །།  ༈	tsadra 2020_json	། མངྒ (1919_OCR) | ། མངྒ་ལཾ།།  (2014_OCR) | །  མངྒ་ལཾ།།  ༈  །། (2014_json)	་བྲིས་སུ་བགྱིས་བ་དགེ་ལེགས་འཕེལ། མངྒ་ལཾ། །    ། །  ༈

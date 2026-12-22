@@ -1,0 +1,13 @@
+note	start	end	tag	confidence	class	proposed	proposed_sigla	other_readings	context
+2	1535	1547	weighed/low_confidence	50	homophone_strict	ཟླ་༣ཚེས་༡༤ལ་	tsadra 2014_json 2020_json	"ཟླ་༡༡ཚེས་༡༡ལ་
+ (1977_OCR) | ཟླ ༢ཚེས ༡༤ལ་ (2014_OCR)"	ྱེན་སྦྱར་བས་དུས་ངན་ཆུ་ཕག་ལོའི་ཟླ་༣ཚེས་༡༤ལ་ཆུ་ཚོད་བཅུ་དྲུག་གི་ཡུན་གྱིས་བས
+8	3751	3758	weighed/support_tie	56	homophone_strict	། ༡ གྲ་	1977_OCR 2014_OCR	།  ༡  གྲྭ་ (tsadra 2020_json) | །  ༡  གྲ་ (2014_json)	ནི།  མོ་ཁྲིམས་དམ་པར་བསྡམ་པ་དང་། ༡ གྲ་ཁྲལ་གསར་རྙིང་ཞིབ་སྡུད་དང་། ༢ ག
+9	3783	3790	weighed/support_tie	56	homophone_strict	། ༢ གྲ་	1977_OCR 2014_OCR	།  ༢  གྲྭ་ (tsadra 2020_json) | །  ༢  གྲ་ (2014_json)	༡ གྲ་ཁྲལ་གསར་རྙིང་ཞིབ་སྡུད་དང་། ༢ གྲ་ཁང་ཉམས་གསོ་གསར་བཞེངས་མཐའ་བསྡུ་
+10	3918	3921	weighed/support_tie	37	homophone_strict	གྲ་	1977_OCR	"གྲྭ་ (tsadra 2020_json) | གྲ་
+
+ (2014_OCR) | གྲ་
+ (2014_json)"	ང་།  ༤  ལོ་ཚོད་སླེབས་པ་ཐམས་ཅད་གྲ་སར་རྡེལ་བཀོད་བྱེད་ནས་མངག་རྒྱུ་
+11	3954	3960	weighed/low_confidence	50	unfolded_1to1	།  ༥  	tsadra 2014_json 2020_json	། ཡ་ (1977_OCR) | ། ༥  (2014_OCR)	རྡེལ་བཀོད་བྱེད་ནས་མངག་རྒྱུ་དང་།  ༥  མར་སླེབས་ནས་བསྙེན་པ་ཆེ་ཆུང་སྡོ
+14	5075	5081	weighed/low_confidence	50	case_marker/allomorph	ཡང་།  	tsadra 2014_json 2020_json	ཀྱང་།  (1977_OCR) | ཡང་།  (2014_OCR)	་རྒོད་ཀྱི་ཡུས་ཆེ་འཚང་བ་ནི་མིན་ཡང་།  ངེད་རང་ལྟ་བུ་ཕུ་འབྲོག་མདའ་ཞིང་
+17	5729	5735	weighed/low_confidence	50	case_marker/allomorph	ཡང་།  	tsadra 2014_json 2020_json	ཀྱང་།  (1977_OCR) | ཡང་།  (2014_OCR)	་པ་ལས།  ཚིག་ངན་བརྡུང་བ་ནི་མིན་ཡང་།  གལ་ཏེ་མ་བཟོད་ན།  སེམས་ཅན་ལས་ངན
+18	5804	5811	weighed/low_confidence	50	visual_ocr_confusion	ཡོད།  །	tsadra 2014_json 2020_json	ཡོང་། ། (1977_OCR) | ཡོད། ། (2014_OCR)	ལ།  །སངས་རྒྱས་ཀྱིས་ཀྱང་ཅི་བྱར་ཡོད།  །ཅེས་པ་དེ་གདའ་བས་མ་ཎི་འདོན་པ་ལས

@@ -1,0 +1,8343 @@
+{
+ "stamp": {
+  "bocritic": "0.0.1+ad36411e2147147606ac02bde1bc52a95a19fee4",
+  "boortho": "0.0.1+3c9c8e6601803125aebf91c2690855067bc599b8",
+  "taxonomy": "4",
+  "models": []
+ },
+ "sigla": [
+  "tsadra",
+  "2013_OCR",
+  "2013_json",
+  "bris_ma_OCR"
+ ],
+ "base": 0,
+ "families": [
+  [
+   "tsadra"
+  ],
+  [
+   "2013_OCR"
+  ],
+  [
+   "2013_json",
+   "bris_ma_OCR"
+  ]
+ ],
+ "text": "༄༅། །སྙན་བརྒྱུད་ཕྲིན་ལས་ཕུར་པའི་གནད་ཏིག་གི་ས་བཅད་བཞུགས། ། ༄༅།  །ན་མོ་གུ་རུ་བཛྲ་ཀུ་མཱ་ར་ཡ།  སྙན་བརྒྱུད་ཕྲིན་ལས་ཕུར་པའི་གནད་ཏིག་འདི་ལ་གསུམ།  བསྒྲུབ་པའི་གཞི།  སྒྲུབ་བྱེད་ཀྱི་ལམ་འབྲས་བུ་དང་བཅས་པ།  ཡན་ལག་གཞན་བཤད་པའོ།  །དང་པོ་ནི།  རྡོ་རྗེ་སྟོང་པ་ཉིད་སོགས་ཀྱིས་ངོ་བོའི་གཞི་དང་།  བཏགས་པའི་གཞི་གཉིས་བསྟན།  གཉིས་པ་ལ་བཞི་ལས།  དང་པོ་མཚན་མ་རྫས་ཀྱི་ཕུར་པ་ནི།  རྩ་དུམ་ལས།  རྡོ་རྗེ་གཞོན་ནུའི་རིག་འཛིན་རྣམས།  །འཁོར་བ་རྡོ་རྗེ་གྲུབ་པར་མཛོད།  །འཁོར་བ་རྡོ་རྗེ་ཕུར་པའི་ལྷ།  །ཡེ་ཤེས་ཁྲོ་བོར་གྲུབ་པར་མཛོད།  །ཅེས་པའི་དགོངས་པ་ཕྱོགས་གཅིག་སྟེ།  འདི་ཉིད་ལས།  ཐོག་མར་དམིགས་པའི་སོགས་ཀྱིས་བསྟན།  འདིལ་གཉིས།  རྟེན་བཅའ་བ་དང་།  བྱིན་གྱིས་བརླབ་པའོ།  །གཉིས་པ་བསྐྱེད་རིམ་སྲིད་པ་ཕུར་པ་ནི།  རྩ་དུམ་ལས།  སྙིང་རྗེས་བསྒྲལ་བའི་སོགས་ཀྱི་དོན་འདི་ཉིད་ལས།  བསྐྱེད་རིམ་སྲིད་པ་སོགས་ཏེ།  འདི་ལ་གཉིས།  སྒྲུབ་པའི་ཐབས།  མན་ངག་གི་ངེས་པའོ།  །དང་པོ་ལ་གཉིས།  མདོར་བསྟན་པ་དང་།  རྒྱས་པར་བཤད་པའོ།  །དང་པོ་ནི།  བསྐྱེད་རིམ་སོགས་སོ།  །གཉིས་པ་ནི།  ཧཱུྃ།  རྡོ་རྗེ་སོགས།  གཉིས་པ་མན་ངག་ལ་གཉིས།  སྟོད་ལས་བསྐྱེད་པའི་གསལ་སྣང་བསྒྲུབ་པ་དང་།  སྨད་ལས་དྲག་པོའི་ལས་སྦྱོར་གྱི་རིམ་པའོ།  །དང་པོ་ནི།  རང་གི་སེམས་ཉིད་སོགས་སོ།  །གཉིས་པ་ལ་གསུམ།  མདོར་བསྟན།  རྒྱས་བཤད།  དོན་བསྡུ་བའོ།  །དང་པོ་ནི།  ནུས་པ་ཐོབ་ནས་སོགས་ཚིག་རྐང་གཉིས་སོ།  །གཉིས་པ་ལ་གཉིས།  ལས་དངོས་དང་།  མཐའ་སྡུད་དོ།  །དང་པོ་ལ་གསུམ་ལས་དང་པོ་སྲུང་བ་ནི།  རྩ་དུམ་ལས།  རྡོ་རྗེ་གསང་བའི་བཀའ་ལུང་གིས།  སོགས་ཀྱི་དོན།  འདིར་རྡོ་རྗེའི་མཁར་དུ་སོགས་ཀྱིས་བསྟན།  གཉིས་པ་ཟློག་པ་ནི།  རྩ་དུམ་ལས།  གདུག་ཅིང་སྡང་སེམས་སོགས་ཀྱི་དོན།  འདིར་ཟློག་པ་དུག་གཏོར་སོགས་ནས་རྔམ་པར་བཟླ།  ཞེས་པའི་བར་གྱིས་བསྟན།  གསུམ་པ་བསད་པ་ནི།  རྩ་དུམ་ལས།  དམ་ཚིག་ཆེན་པོའི་སོགས་ཀྱི་དོན།  འདིར་བསད་ལས་ཕུང་སའི་སོགས་ཀྱིས་བསྟན།  གཉིས་པ་མཐའ་སྡུད་ལ་མནན་འཕང་སྲེག་གསུམ་ལས།  མནན་པ་ནི།  རྩ་དུམ་ལས།  ཁྲོ་མོ་འབར་བའི་གཏུན་ཁུང་སོགས་ཀྱི་དོན་འདིར་མནན་པ་པུ་རི་ནག་པོ་སོགས།  འཕང་བ་ནི།  གོང་གི་ལྷ་རྣམས་ནམ་མཁའི་སོགས་ཀྱིས་བསྟན།  སྲེག་པ་ནི།  རྩ་དུམ་ལས།  རྡོ་རྗེ་མེ་ཡིས་སྙིང་བསྲེགས་སོགས་ཀྱི་དོན།  འདིར།  རྡོ་རྗེ་ཐབ་ཀྱི་སོགས་ཀྱིས་བསྟན།  དོན་བསྡུ་བ་ནི།  དེ་སོགས་སོ།  །གསུམ་པ་རྩ་རླུང་བྱང་སེམས་ཀྱི་ཕུར་པ་ལ་གསུམ།  མདོར་བསྟན།  རྒྱས་བཤད།  དོན་བསྡུ་བའོ།  །གཉིས་པ་ལ་གཉིས།  གཞི་རླུང་དང་གཏུམ་མོ་བསྒོམ་པ་དང་།  ལམ་ཕོ་ཉའི་སྤྱོད་པ་བསྒྲུབ་པའོ།  །དང་པོ་ནི།  རྩ་དུམ་ལས།  རྡུངས་ཤིག་རྡོ་རྗེ་འབར་བའི་གཏུན།  །བཀའ་ལས་འདའ་བྱེད་སྡིག་ཅན་རྣམས།  །རྡོ་རྗེ་མེ་ཡིས་སྙིང་བསྲེགས་ནས།  །ལུས་ངག་རྡུལ་བཞིན་བརླབ་པར་མཛོད།  །ཅེས་པའི་དོན།  དེ་ལ་ཐོག་མར་སོགས་ཀྱིས་བསྟན།  གཉིས་པ་ནི།  རྩ་དུམ་ལས།  ཁྲོ་མོ་འབར་བའི་གཏུན་ཁུང་དུ།  །རྡོ་རྗེ་ཐོ་བས་བརྡུངས་བྱས་ནས།  །ལྷ་ཡང་རུང་སྟེ་བསྒྲལ་བར་བྱ།  །ཞེས་པའི་དོན།  འདིར།  སྣང་བ་བདེ་བར་སོགས་ཀྱིས་བསྟན།  གསུམ་པ་དོན་བསྡུ་བ་ནི།  ཨེ་ཡིག་སོགས་སོ།  །བཞི་པ་རིག་པ་ཡེ་ཤེས་ཀྱི་ཕུར་པ་ལ་གསུམ།  མདོར་བསྟན།  རྒྱས་བཤད།  དོན་བསྡུ་བའོ།  །དང་པོ་ནི།  རིག་པ་སོགས་སོ།  །གཉིས་པ་ལ་གཉིས།  གཞི་ཀ་དག་སོར་བཞག་ཉམས་ལེན་དང་།  ལམ་བོགས་འབྱིན་ལྷུན་གྲུབ་ཀྱི་ཉམས་ལེན་ནོ།  །དང་པོ་ནི།  རྩ་དུམ་ལས།  རྡོ་རྗེ་ཁྲོ་བོས་ཞེ་སྡང་གཅོད།  །མཚོན་ཆེན་སྔོན་པོ་ཆེར་འབར་བ།  ཞེས་པའི་དོན།  དེ་ཕྱིར་ལུས་ཀྱི་ཆ་སོགས་ཀྱིས་བསྟན།  གཉིས་པ་ནི།  རྩ་དུམ་ལས།  ནམ་མཁའི་དཀྱིལ་དུ་ཐིག་ལེ་ཤར།  །སྲོག་གི་སྒོ་རུ་ཤར་བ་དང་།  །སྙིང་གི་དཀྱིལ་དུ་བསྒོམ་པར་བྱ།  །ཞེས་པའི་དོན།  དེ་ཚེ་བོགས་འབྱིན་སོགས་ཀྱིས་བསྟན།  དོན་བསྡུ་བའི་སྒོ་ནས་མཐར་ཐུག་གི་འབྲས་བུ་བསྟན་པ་ནི།  སླར་ཡང་སོགས་སོ།  །གསུམ་པ་ལམ་གྱི་ཆ་རྐྱེན་གཞན་བཤད་པ་ལ་གཉིས།  རིམ་པ་དབང་གི་ཆོ་ག་དང་།  བཀྲ་ཤིས་ཚེ་ཡི་ཆོ་གའོ།  །དང་པོ་ནི།  རྩ་དུམ་ལས།  ཐབས་ཀྱི་སྤྱོད་པས་སེམས་ཅན་དོན།  །སོགས་ཀྱི་དོན།  དེ་ལྟ་བུ་ཡི་ཟབ་རྒྱས་སོགས་ཀྱིས་བསྟན།  གཉིས་པ་ནི།  ཚེ་ནི་རྣམ་པ་སོགས་ཏེ།  འདི་ལ་བཞི།  བསྒྲུབ་བྱའི་ཚེ།  བསྒྲུབ་པའི་དགོས་ཆེད།  སྒྲུབ་བྱེད་ཀྱི་ཐབས།  གྲུབ་པའི་འབྲས་བུའོ།  །ཞེས་པའང་ཟབ་ཆོས་འདི་ཉིད་ཀྱི་བདག་པོར་ཁྱད་པར་དུ་བསྔགས་པ་དཀྱིལ་འཁོར་ཆེན་པོའི་རྡོ་རྗེའི་སློབ་དཔོན་འཇམ་པའི་དབྱངས་བློ་གྲོས་མཐའ་ཡས་ཀྱི་དགོངས་བཞེད་ལྟར་པདྨ་འོད་གསལ་མདོ་སྔགས་གླིང་པའི་སྡེས་དཔལ་སྤུངས་ཡིད་དགའ་ཆོས་འཛིན་གྱི་ཆོས་གྲྭར་བྲིས་ཏེ་ཤྲཱི་བཛྲ་ཀུ་མཱ་རའི་ཚོགས་ཁང་ཆེན་མོར་དཔལ་རྡོ་རྗེ་གཞོན་ནུའི་ཚོམ་བུ་ཚོགས་ཀྱི་སྒྲུབ་པའི་སྐབས་སུ་ཞིབ་མོར་བཤད་པས་གཏན་ལ་ཕབ་པ་དགེ་ལེགས་སུ་གྱུར་ཅིག  །སརྦ་མངྒ་ལཾ། །",
+ "notes": [
+  {
+   "rows": [
+    0
+   ],
+   "start": 0,
+   "end": 5,
+   "readings": [
+    {
+     "text": "༄༅། །",
+     "sigla": [
+      "tsadra",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "",
+     "sigla": [
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "yig_mgo"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "yig_mgo"
+  },
+  {
+   "rows": [
+    8
+   ],
+   "start": 36,
+   "end": 45,
+   "readings": [
+    {
+     "text": "ཏིག་གི་ས་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཏིག་གིས་",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    11
+   ],
+   "start": 54,
+   "end": 64,
+   "readings": [
+    {
+     "text": "།། ༄༅།  །",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "yig_mgo"
+    },
+    {
+     "text": "།  །",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "yig_mgo"
+    },
+    {
+     "text": "།། །།\n\f\n༄༅། །",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    19
+   ],
+   "start": 85,
+   "end": 87,
+   "readings": [
+    {
+     "text": "ར་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རཱ་",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "stacking",
+      "sanskrit"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "sanskrit"
+    }
+   ],
+   "tag": "rule/sanskrit_majority",
+   "weighing": null,
+   "rules_used": [
+    {
+     "rule": "sanskrit_majority",
+     "reference": "family votes 2.5 to 0.5",
+     "source": "རཱ",
+     "target": "ར"
+    }
+   ],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "sanskrit"
+  },
+  {
+   "rows": [
+    21
+   ],
+   "start": 88,
+   "end": 91,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    27
+   ],
+   "start": 114,
+   "end": 118,
+   "readings": [
+    {
+     "text": "པའི་",
+     "sigla": [
+      "tsadra",
+      "2013_json",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 66.66666666666666,
+      "supporters": [
+       "tsadra",
+       "2013_json",
+       "bris_ma_OCR"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 66.66666666666666,
+      "abstained": []
+     },
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "བའི་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "case_marker/allomorph"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2013_OCR"
+      ],
+      "families": [
+       [
+        "2013_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": "case_marker/allomorph"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 66.66666666666667,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/allomorph"
+  },
+  {
+   "rows": [
+    33
+   ],
+   "start": 136,
+   "end": 139,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    37
+   ],
+   "start": 153,
+   "end": 156,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    47
+   ],
+   "start": 190,
+   "end": 193,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  \n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    53
+   ],
+   "start": 210,
+   "end": 214,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    57
+   ],
+   "start": 222,
+   "end": 225,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    66
+   ],
+   "start": 257,
+   "end": 262,
+   "readings": [
+    {
+     "text": "བོའི་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བོའི་་་་་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    69
+   ],
+   "start": 269,
+   "end": 272,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    75
+   ],
+   "start": 294,
+   "end": 297,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    81
+   ],
+   "start": 312,
+   "end": 315,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    91
+   ],
+   "start": 343,
+   "end": 346,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    93
+   ],
+   "start": 349,
+   "end": 353,
+   "readings": [
+    {
+     "text": "དུམ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "དུམ་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    95
+   ],
+   "start": 355,
+   "end": 362,
+   "readings": [
+    {
+     "text": "།  རྡོ་",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། རྡོ་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  རྡོ་",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    },
+    {
+     "text": "༏ རྡོ་་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    102
+   ],
+   "start": 389,
+   "end": 393,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    110
+   ],
+   "start": 420,
+   "end": 424,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    118
+   ],
+   "start": 449,
+   "end": 453,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    126
+   ],
+   "start": 480,
+   "end": 484,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། །\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    134
+   ],
+   "start": 514,
+   "end": 517,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    136
+   ],
+   "start": 521,
+   "end": 525,
+   "readings": [
+    {
+     "text": "ཉིད་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཉིད་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    138
+   ],
+   "start": 527,
+   "end": 530,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    146
+   ],
+   "start": 561,
+   "end": 569,
+   "readings": [
+    {
+     "text": "།  འདིལ་",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། འདི་ལ་",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    148
+   ],
+   "start": 573,
+   "end": 576,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    150
+   ],
+   "start": 581,
+   "end": 585,
+   "readings": [
+    {
+     "text": "བཅའ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བཅའ་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    153
+   ],
+   "start": 590,
+   "end": 593,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    158
+   ],
+   "start": 611,
+   "end": 615,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    168
+   ],
+   "start": 648,
+   "end": 651,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    171
+   ],
+   "start": 658,
+   "end": 663,
+   "readings": [
+    {
+     "text": "ལས།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "ལས་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    },
+    {
+     "text": "ལས། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    176
+   ],
+   "start": 683,
+   "end": 688,
+   "readings": [
+    {
+     "text": "སོགས་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སོགས་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    178
+   ],
+   "start": 692,
+   "end": 696,
+   "readings": [
+    {
+     "text": "དོན་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "དོན།\n\f\n༄༅། །",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    182
+   ],
+   "start": 706,
+   "end": 709,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    189
+   ],
+   "start": 734,
+   "end": 737,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    193
+   ],
+   "start": 747,
+   "end": 750,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    197
+   ],
+   "start": 763,
+   "end": 766,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    203
+   ],
+   "start": 782,
+   "end": 786,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    208
+   ],
+   "start": 798,
+   "end": 801,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    213
+   ],
+   "start": 816,
+   "end": 819,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    218
+   ],
+   "start": 834,
+   "end": 838,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    221
+   ],
+   "start": 844,
+   "end": 849,
+   "readings": [
+    {
+     "text": "ནི།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "ནི་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "tsheg_merge_split"
+    },
+    {
+     "text": "ནི།  \n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "ནི། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    226
+   ],
+   "start": 867,
+   "end": 871,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    230
+   ],
+   "start": 880,
+   "end": 883,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    232
+   ],
+   "start": 887,
+   "end": 890,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    236
+   ],
+   "start": 902,
+   "end": 905,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    238
+   ],
+   "start": 910,
+   "end": 912,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པ་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    243
+   ],
+   "start": 924,
+   "end": 927,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    253
+   ],
+   "start": 966,
+   "end": 969,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    263
+   ],
+   "start": 1005,
+   "end": 1009,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    267
+   ],
+   "start": 1017,
+   "end": 1023,
+   "readings": [
+    {
+     "text": "།  རང་",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "།\n\f\nརང་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  \nརང་",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། རང་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    273
+   ],
+   "start": 1042,
+   "end": 1046,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    278
+   ],
+   "start": 1059,
+   "end": 1062,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    281
+   ],
+   "start": 1071,
+   "end": 1074,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    284
+   ],
+   "start": 1082,
+   "end": 1085,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    288
+   ],
+   "start": 1097,
+   "end": 1101,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    292
+   ],
+   "start": 1109,
+   "end": 1112,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    297
+   ],
+   "start": 1125,
+   "end": 1130,
+   "readings": [
+    {
+     "text": "སོགས་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "སོགས་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    302
+   ],
+   "start": 1145,
+   "end": 1149,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    307
+   ],
+   "start": 1162,
+   "end": 1165,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    309
+   ],
+   "start": 1168,
+   "end": 1173,
+   "readings": [
+    {
+     "text": "དངོས་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "དངོས་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    311
+   ],
+   "start": 1176,
+   "end": 1179,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    315
+   ],
+   "start": 1190,
+   "end": 1194,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    326
+   ],
+   "start": 1225,
+   "end": 1228,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    330
+   ],
+   "start": 1237,
+   "end": 1240,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    338
+   ],
+   "start": 1267,
+   "end": 1270,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    342
+   ],
+   "start": 1282,
+   "end": 1285,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    351
+   ],
+   "start": 1321,
+   "end": 1324,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    355
+   ],
+   "start": 1336,
+   "end": 1338,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པ་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    357
+   ],
+   "start": 1340,
+   "end": 1343,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  ",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    361
+   ],
+   "start": 1352,
+   "end": 1355,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n\f\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    369
+   ],
+   "start": 1385,
+   "end": 1388,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    380
+   ],
+   "start": 1427,
+   "end": 1430,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    386
+   ],
+   "start": 1450,
+   "end": 1453,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། །\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    392
+   ],
+   "start": 1468,
+   "end": 1471,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    396
+   ],
+   "start": 1480,
+   "end": 1483,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    399
+   ],
+   "start": 1490,
+   "end": 1494,
+   "readings": [
+    {
+     "text": "ཆེན་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཆེན་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    404
+   ],
+   "start": 1511,
+   "end": 1514,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    413
+   ],
+   "start": 1548,
+   "end": 1551,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། །\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    414
+   ],
+   "start": 1551,
+   "end": 1558,
+   "readings": [
+    {
+     "text": "གཉིས་པ་",
+     "sigla": [
+      "tsadra",
+      "2013_json",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 66.66666666666666,
+      "supporters": [
+       "tsadra",
+       "2013_json",
+       "bris_ma_OCR"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 66.66666666666666,
+      "abstained": []
+     },
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "གཉིས་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "case_marker/change"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2013_OCR"
+      ],
+      "families": [
+       [
+        "2013_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": "case_marker/change"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 66.66666666666667,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/change"
+  },
+  {
+   "rows": [
+    423
+   ],
+   "start": 1589,
+   "end": 1592,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    427
+   ],
+   "start": 1600,
+   "end": 1603,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    431
+   ],
+   "start": 1612,
+   "end": 1615,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    440
+   ],
+   "start": 1648,
+   "end": 1652,
+   "readings": [
+    {
+     "text": "དོན་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "དོན་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "དོན།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    449
+   ],
+   "start": 1679,
+   "end": 1682,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    453
+   ],
+   "start": 1690,
+   "end": 1693,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    463
+   ],
+   "start": 1730,
+   "end": 1733,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    467
+   ],
+   "start": 1742,
+   "end": 1745,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    471
+   ],
+   "start": 1754,
+   "end": 1757,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    481
+   ],
+   "start": 1796,
+   "end": 1799,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    483
+   ],
+   "start": 1803,
+   "end": 1806,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    487
+   ],
+   "start": 1817,
+   "end": 1821,
+   "readings": [
+    {
+     "text": "ཀྱི་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "ཀྱི་\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    491
+   ],
+   "start": 1835,
+   "end": 1838,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    496
+   ],
+   "start": 1851,
+   "end": 1854,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    500
+   ],
+   "start": 1864,
+   "end": 1868,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    502
+   ],
+   "start": 1873,
+   "end": 1875,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པ་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    512
+   ],
+   "start": 1908,
+   "end": 1911,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    515
+   ],
+   "start": 1920,
+   "end": 1923,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    518
+   ],
+   "start": 1931,
+   "end": 1934,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    522
+   ],
+   "start": 1946,
+   "end": 1950,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    527
+   ],
+   "start": 1963,
+   "end": 1966,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    531
+   ],
+   "start": 1978,
+   "end": 1983,
+   "readings": [
+    {
+     "text": "གཏུམ་",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "གཏུམ་\n\f\n",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "གཏུམ་\n༄༅།  །",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "yig_mgo"
+    },
+    {
+     "text": "གཏུམ་\n\f\n༄༅། །",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "yig_mgo"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "yig_mgo"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "yig_mgo"
+  },
+  {
+   "rows": [
+    536
+   ],
+   "start": 1997,
+   "end": 2000,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    544
+   ],
+   "start": 2028,
+   "end": 2032,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    548
+   ],
+   "start": 2040,
+   "end": 2043,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    552
+   ],
+   "start": 2052,
+   "end": 2055,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    557
+   ],
+   "start": 2073,
+   "end": 2077,
+   "readings": [
+    {
+     "text": "འབར་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "འབར་་་་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    560
+   ],
+   "start": 2085,
+   "end": 2089,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    568
+   ],
+   "start": 2117,
+   "end": 2121,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    574
+   ],
+   "start": 2141,
+   "end": 2148,
+   "readings": [
+    {
+     "text": "བསྲེགས་",
+     "sigla": [
+      "tsadra",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "བསྲེགས་\n",
+     "sigla": [
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    576
+   ],
+   "start": 2150,
+   "end": 2154,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  །",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    581
+   ],
+   "start": 2171,
+   "end": 2176,
+   "readings": [
+    {
+     "text": "བརླབ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2013_OCR",
+       "2013_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2013_OCR"
+       ],
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བརླག་",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "visual_ocr_confusion"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "bris_ma_OCR"
+      ],
+      "families": [
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "visual_ocr_confusion"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "visual_ocr_confusion"
+  },
+  {
+   "rows": [
+    584
+   ],
+   "start": 2183,
+   "end": 2187,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    588
+   ],
+   "start": 2198,
+   "end": 2201,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    596
+   ],
+   "start": 2227,
+   "end": 2230,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    600
+   ],
+   "start": 2239,
+   "end": 2242,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    604
+   ],
+   "start": 2251,
+   "end": 2254,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    612
+   ],
+   "start": 2280,
+   "end": 2284,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    616
+   ],
+   "start": 2295,
+   "end": 2298,
+   "readings": [
+    {
+     "text": "བས་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བས་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    618
+   ],
+   "start": 2305,
+   "end": 2309,
+   "readings": [
+    {
+     "text": "བྱས་",
+     "sigla": [
+      "tsadra",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "བྱས་\n",
+     "sigla": [
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    620
+   ],
+   "start": 2311,
+   "end": 2315,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "༑  །",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    628
+   ],
+   "start": 2340,
+   "end": 2344,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    632
+   ],
+   "start": 2355,
+   "end": 2358,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    634
+   ],
+   "start": 2362,
+   "end": 2365,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    642
+   ],
+   "start": 2392,
+   "end": 2395,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    644
+   ],
+   "start": 2400,
+   "end": 2402,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "པ་་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    649
+   ],
+   "start": 2415,
+   "end": 2418,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    654
+   ],
+   "start": 2432,
+   "end": 2436,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    666
+   ],
+   "start": 2471,
+   "end": 2474,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  \n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    669
+   ],
+   "start": 2483,
+   "end": 2486,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    672
+   ],
+   "start": 2494,
+   "end": 2497,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    676
+   ],
+   "start": 2509,
+   "end": 2513,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། །\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    680
+   ],
+   "start": 2521,
+   "end": 2524,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    685
+   ],
+   "start": 2537,
+   "end": 2541,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    690
+   ],
+   "start": 2554,
+   "end": 2557,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    695
+   ],
+   "start": 2570,
+   "end": 2574,
+   "readings": [
+    {
+     "text": "བཞག་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 83.33333333333334,
+      "supporters": [
+       "tsadra",
+       "2013_OCR",
+       "2013_json"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2013_OCR"
+       ],
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 83.33333333333334,
+      "abstained": []
+     },
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བཞག་གི་",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "case_marker/change"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 16.666666666666664,
+      "supporters": [
+       "bris_ma_OCR"
+      ],
+      "families": [
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 16.666666666666664,
+      "abstained": []
+     },
+     "support": 16.666666666666664,
+     "difference_class": "case_marker/change"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 83.33333333333334,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/change"
+  },
+  {
+   "rows": [
+    699
+   ],
+   "start": 2585,
+   "end": 2588,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    704
+   ],
+   "start": 2607,
+   "end": 2612,
+   "readings": [
+    {
+     "text": "གྲུབ་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གྲུབ་\n\f\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    709
+   ],
+   "start": 2626,
+   "end": 2630,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། །\n",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  །\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    713
+   ],
+   "start": 2638,
+   "end": 2641,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    717
+   ],
+   "start": 2650,
+   "end": 2653,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    725
+   ],
+   "start": 2680,
+   "end": 2684,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    733
+   ],
+   "start": 2710,
+   "end": 2713,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    737
+   ],
+   "start": 2724,
+   "end": 2730,
+   "readings": [
+    {
+     "text": "།  དེ་",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། དེ་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། དེ་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    745
+   ],
+   "start": 2759,
+   "end": 2762,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    747
+   ],
+   "start": 2767,
+   "end": 2769,
+   "readings": [
+    {
+     "text": "པ་",
+     "sigla": [
+      "tsadra",
+      "2013_json",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": {
+      "support": 66.66666666666666,
+      "supporters": [
+       "tsadra",
+       "2013_json",
+       "bris_ma_OCR"
+      ],
+      "families": [
+       [
+        "tsadra"
+       ],
+       [
+        "2013_json",
+        "bris_ma_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 66.66666666666666,
+      "abstained": []
+     },
+     "support": 66.66666666666666,
+     "difference_class": null
+    },
+    {
+     "text": "བ་",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "case_marker/allomorph"
+     ],
+     "chosen": false,
+     "score": {
+      "support": 33.33333333333333,
+      "supporters": [
+       "2013_OCR"
+      ],
+      "families": [
+       [
+        "2013_OCR"
+       ]
+      ],
+      "weights": [
+       {
+        "weigher": "validity",
+        "score": 100.0,
+        "raw": null
+       }
+      ],
+      "combined": 33.33333333333333,
+      "abstained": []
+     },
+     "support": 33.33333333333333,
+     "difference_class": "case_marker/allomorph"
+    }
+   ],
+   "tag": "weighed",
+   "weighing": {
+    "confidence": 66.66666666666667,
+    "combination": "support × mean(validity)",
+    "weighers": [
+     "support",
+     "validity"
+    ]
+   },
+   "rules_used": [],
+   "rules_tried": [
+    {
+     "rule": "particle",
+     "reason": "several readings fit BoOrtho's particle rules",
+     "references": []
+    }
+   ],
+   "review": false,
+   "difference_class": "case_marker/allomorph"
+  },
+  {
+   "rows": [
+    749
+   ],
+   "start": 2771,
+   "end": 2774,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    753
+   ],
+   "start": 2783,
+   "end": 2786,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    756
+   ],
+   "start": 2794,
+   "end": 2800,
+   "readings": [
+    {
+     "text": "དཀྱིལ་",
+     "sigla": [
+      "tsadra",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "དཀྱིལ་\n",
+     "sigla": [
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    761
+   ],
+   "start": 2812,
+   "end": 2816,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    769
+   ],
+   "start": 2839,
+   "end": 2843,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    777
+   ],
+   "start": 2871,
+   "end": 2875,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    781
+   ],
+   "start": 2886,
+   "end": 2889,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    789
+   ],
+   "start": 2920,
+   "end": 2923,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    797
+   ],
+   "start": 2951,
+   "end": 2954,
+   "readings": [
+    {
+     "text": "གི་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "གི་་་་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    803
+   ],
+   "start": 2971,
+   "end": 2974,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "།\n\f\n",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  \n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    808
+   ],
+   "start": 2988,
+   "end": 2992,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    820
+   ],
+   "start": 3030,
+   "end": 3033,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    828
+   ],
+   "start": 3054,
+   "end": 3057,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    835
+   ],
+   "start": 3077,
+   "end": 3081,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    839
+   ],
+   "start": 3089,
+   "end": 3092,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    842
+   ],
+   "start": 3099,
+   "end": 3104,
+   "readings": [
+    {
+     "text": "ལས།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "ལས། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "ལས་། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    850
+   ],
+   "start": 3132,
+   "end": 3136,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": null
+    },
+    {
+     "text": "། །\n",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "།  །\n",
+     "sigla": [
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "punctuation"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "punctuation"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "punctuation"
+  },
+  {
+   "rows": [
+    854
+   ],
+   "start": 3148,
+   "end": 3151,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    860
+   ],
+   "start": 3166,
+   "end": 3171,
+   "readings": [
+    {
+     "text": "རྒྱས་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "རྒྱས་་\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    864
+   ],
+   "start": 3185,
+   "end": 3188,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    865
+   ],
+   "start": 3188,
+   "end": 3200,
+   "readings": [
+    {
+     "text": "གཉིས་པ་ནི།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "གཉིས་པ་ནི། ",
+     "sigla": [
+      "2013_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 33.33333333333333,
+     "difference_class": "whitespace_linebreak"
+    },
+    {
+     "text": "གཉིས་པནི། ",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    872
+   ],
+   "start": 3219,
+   "end": 3222,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    876
+   ],
+   "start": 3231,
+   "end": 3234,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    880
+   ],
+   "start": 3248,
+   "end": 3251,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    885
+   ],
+   "start": 3270,
+   "end": 3273,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    887
+   ],
+   "start": 3279,
+   "end": 3284,
+   "readings": [
+    {
+     "text": "བྱེད་",
+     "sigla": [
+      "tsadra",
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 83.33333333333334,
+     "difference_class": null
+    },
+    {
+     "text": "བྱེད་་\n\f\n",
+     "sigla": [
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "tsheg_merge_split"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 16.666666666666664,
+     "difference_class": "tsheg_merge_split"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "tsheg_merge_split"
+  },
+  {
+   "rows": [
+    890
+   ],
+   "start": 3291,
+   "end": 3294,
+   "readings": [
+    {
+     "text": "།  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    893
+   ],
+   "start": 3303,
+   "end": 3308,
+   "readings": [
+    {
+     "text": "འབྲས་",
+     "sigla": [
+      "tsadra",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "འབྲས་\n",
+     "sigla": [
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    895
+   ],
+   "start": 3312,
+   "end": 3316,
+   "readings": [
+    {
+     "text": "།  །",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "། །",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    952
+   ],
+   "start": 3556,
+   "end": 3560,
+   "readings": [
+    {
+     "text": "རའི་",
+     "sigla": [
+      "tsadra",
+      "bris_ma_OCR"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "རའི་\n",
+     "sigla": [
+      "2013_OCR",
+      "2013_json"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  },
+  {
+   "rows": [
+    982
+   ],
+   "start": 3675,
+   "end": 3680,
+   "readings": [
+    {
+     "text": "ཅིག  ",
+     "sigla": [
+      "tsadra",
+      "2013_json"
+     ],
+     "classes": [],
+     "chosen": true,
+     "score": null,
+     "support": 50.0,
+     "difference_class": null
+    },
+    {
+     "text": "ཅིག ",
+     "sigla": [
+      "2013_OCR",
+      "bris_ma_OCR"
+     ],
+     "classes": [
+      "whitespace_linebreak"
+     ],
+     "chosen": false,
+     "score": null,
+     "support": 50.0,
+     "difference_class": "whitespace_linebreak"
+    }
+   ],
+   "tag": "rule/typography",
+   "weighing": null,
+   "rules_used": [],
+   "rules_tried": [],
+   "review": false,
+   "difference_class": "whitespace_linebreak"
+  }
+ ]
+}

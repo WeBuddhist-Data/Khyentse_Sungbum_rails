@@ -1,0 +1,4 @@
+note	start	end	tag	confidence	class	proposed	proposed_sigla	other_readings	context
+1	2577	2588	weighed/support_tie	44	homophone	འབེབས་སྦྱང་	tsadra 2020_json	"འབེབས་སྤྱང་ (1977_OCR) | འབེབས་
+སྦྱང་ (2014_OCR 2014_json)"	་རྗེ་བླ་མ་བསྒོམས་ལ།  བདུད་རྩི་འབེབས་སྦྱང་དང་།  ཁྱད་པར་རང་གི་ལྕེ་སྟེང་སྣ
+5	4396	4403	weighed/low_confidence	56	unfolded_1to1	དང་།  །	tsadra 2014_json 2020_json	དག ། (1977_OCR) | དང་། ། (2014_OCR)	 སྤྱི་བོ་ནས་ཞུགས།  ཚེའི་བར་ཆད་དང་།  །འཆི་མེད་ཐོབ་པར་བསམ།  བུམ་ནང་དུ
