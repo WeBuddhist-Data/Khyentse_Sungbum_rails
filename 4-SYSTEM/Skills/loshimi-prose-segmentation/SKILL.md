@@ -52,7 +52,7 @@ All in `0-INBOX/loshimi/<text-id>/`:
 | `ops.json` | The review: merge / split / note operations (written by the model) |
 | `edited.json` | The draft with the operations applied (same shape as `draft.json`) |
 | `segments.json` | **The deliverable** (spec §8): a JSON list of `{"text", "note"?}` in order |
-| `segments.md` | **The final segmented file:** the same segments as plain text, one per paragraph, separated by two line breaks. Written by `finalize` alongside `segments.json` |
+| `segments.md` | **The final segmented file:** the same segments as plain text, untrimmed, one per paragraph, separated by two line breaks. Written by `finalize` alongside `segments.json` |
 | `final-report.md` | The check report on `segments.json` |
 
 Nothing is written to `1-SOURCES/` or `2-RAILS/`, and no block IDs are added.
@@ -81,19 +81,19 @@ Nothing is written to `1-SOURCES/` or `2-RAILS/`, and no block IDs are added.
 ]
 ```
 
-`segments.md`, the final segmented file. Each segment is one paragraph: its text with leading and trailing whitespace trimmed, and segments separated by exactly two line breaks (`\n\n`, one blank line). The file ends with a single newline. No frontmatter, headings, block IDs or notes. Splitting the file on `\n\n` gives back the segments of `segments.json` in order.
+`segments.md`, the final segmented file. Each segment is one paragraph: its text exactly as in `segments.json`, **leading and trailing spaces kept, never trimmed**, and segments separated by exactly two line breaks (`\n\n`, one blank line). The file ends with a single newline. No frontmatter, headings, block IDs or notes. Dropping that last newline and splitting the file on `\n\n` gives back the `text` values of `segments.json` in order.
 
 ```markdown
 ལྟ་བ་ཉམས་སུ་ལེན་ཚུལ་ལོ། །
 
-དང་པོ་ལ། སྔོན་འགྲོ་དང་། དངོས་གཞི་གཉིས།
+དང་པོ་ལ། སྔོན་འགྲོ་དང་། དངོས་གཞི་གཉིས། 
 
-དང་པོ་ནི།
+དང་པོ་ནི། 
 
-དེས་ན་རྐང་པ་རྡོ་རྗེའི་སྐྱིལ་ཀྲུང་བཅའ།
+དེས་ན་རྐང་པ་རྡོ་རྗེའི་སྐྱིལ་ཀྲུང་བཅའ། 
 ```
 
-Because the whitespace between segments is trimmed, `segments.md` is **not** a byte-exact copy of the source. `segments.json` remains the exact record (rule 1) and the only place the notes are kept. `finalize` refuses to write either file if a segment contains a blank line of its own, since the markdown would read it as two segments.
+The space after a segment's closing shad therefore stays at the end of its line. Do not strip it, by hand or with an editor that removes trailing whitespace on save. The one exception is a line break at the edge of a segment, which can occur only with `--no-normalize`: it is dropped from `segments.md` because it would blur the separator. `segments.json` remains the exact record (rule 1) and the only place the notes are kept. `finalize` refuses to write either file if a segment contains a blank line of its own, since the markdown would read it as two segments.
 
 `draft.json` / `edited.json` (working files), one object per segment:
 
@@ -215,7 +215,7 @@ Paths below are from the vault root. `S=4-SYSTEM/Skills/loshimi-prose-segmentati
    python3 $S check <norm> 0-INBOX/loshimi/<text-id>/edited.json --report 0-INBOX/loshimi/<text-id>/final-report.md
    ```
    Zero errors are required. Resolve each warning (heading glued to text, possible split stanza, stanza joined, rubric after verse, over 70 syllables) with an op or a note, or confirm it as correct.
-10. **Finalize.** This writes `segments.json` and `segments.md` (the segmented markdown, two line breaks between segments) in the same folder. `--md <path>` writes the markdown elsewhere.
+10. **Finalize.** This writes `segments.json` and `segments.md` (the segmented markdown, two line breaks between segments, spaces at segment edges kept) in the same folder. `--md <path>` writes the markdown elsewhere.
    ```
    python3 $S finalize <norm> 0-INBOX/loshimi/<text-id>/edited.json 0-INBOX/loshimi/<text-id>/segments.json
    python3 $S check <norm> 0-INBOX/loshimi/<text-id>/segments.json --report 0-INBOX/loshimi/<text-id>/final-report.md
@@ -251,7 +251,7 @@ Paths below are from the vault root. `S=4-SYSTEM/Skills/loshimi-prose-segmentati
 - [ ] Every flagged segment resolved by an op or a note, and the whole draft read once in order
 - [ ] `edit` and `check` ran with **0 errors**; every remaining warning is either resolved or confirmed in the report to the human
 - [ ] `segments.json` written by `finalize`; `check` on it shows 0 errors; joined, it equals `source.normalized.txt` exactly
-- [ ] `segments.md` written by `finalize` (never by hand): one segment per paragraph, separated by two line breaks, same count and order as `segments.json`
+- [ ] `segments.md` written by `finalize` (never by hand): one segment per paragraph, separated by two line breaks, leading and trailing spaces not trimmed, same count and order as `segments.json`
 - [ ] Every title, homage, outline statement, heading, standalone mantra, colophon and closing is its own segment
 - [ ] No stanza is split across segments and no two stanzas share one
 - [ ] Every ambiguous cut and every corrupt passage carries a note
