@@ -1,0 +1,119 @@
+[
+  {
+    "op": "note",
+    "id": "s0017b",
+    "note": "the emblems in the remaining right hands (second to eighth) are grouped in one segment, those of the left hands in the next"
+  },
+  {
+    "op": "note",
+    "id": "s0036",
+    "note": "a list of deities placed at the sense organs, not a metrical stanza; kept as one segment"
+  },
+  {
+    "op": "note",
+    "id": "s0046",
+    "note": "one long recited mantra, kept whole (over 70 syllables)"
+  },
+  {
+    "op": "note",
+    "id": "s0063ab",
+    "note": "a verse given only by its opening lines"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0009b",
+      "s0010a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0016",
+      "s0017aaaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0017b",
+      "s0018",
+      "s0019",
+      "s0020",
+      "s0021",
+      "s0022",
+      "s0023"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0024",
+      "s0025",
+      "s0026",
+      "s0027",
+      "s0028",
+      "s0029",
+      "s0030"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0033",
+      "s0034aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0034b",
+      "s0035a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0037b",
+      "s0038",
+      "s0039"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0046",
+      "s0047",
+      "s0048",
+      "s0049",
+      "s0050",
+      "s0051",
+      "s0052",
+      "s0053",
+      "s0054",
+      "s0055",
+      "s0056"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0061b",
+      "s0062a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0062b",
+      "s0063aaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0065",
+      "s0066aa"
+    ]
+  }
+]

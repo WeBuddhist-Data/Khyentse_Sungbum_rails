@@ -1,0 +1,119 @@
+[
+  {
+    "op": "note",
+    "id": "s0012ab",
+    "note": "invitation verse of eleven lines, divided 4 + 3 + 4 by sense"
+  },
+  {
+    "op": "note",
+    "id": "s0033",
+    "note": "five-line verse, kept as one stanza"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0003b",
+      "s0004a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0005",
+      "s0006aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0006b",
+      "s0007"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0009b",
+      "s0010a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0011b",
+      "s0012aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0012b",
+      "s0013",
+      "s0014a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0015",
+      "s0016"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0022",
+      "s0023",
+      "s0024"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0027b",
+      "s0028a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0028b",
+      "s0029aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0030",
+      "s0031"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0032",
+      "s0033"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0038b",
+      "s0039"
+    ]
+  }
+]

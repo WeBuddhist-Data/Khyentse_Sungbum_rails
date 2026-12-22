@@ -1,0 +1,13 @@
+{
+  "source": "0-INBOX/critical_editions/B1102.47/B1102.47_critical.txt",
+  "raw_sha256": "00cbf649913d0edf2804d9c730cf5ea94535add5c2d0544a42413c0b0b19657c",
+  "raw_chars": 5000,
+  "genre": "narrative",
+  "normalized": true,
+  "normalizer": "botok_rs.normalize_corpus",
+  "botok_rs_version": "0.2.0",
+  "strip_control": true,
+  "segmented_source": "0-INBOX/loshimi/B1102.47_critical/source.normalized.txt",
+  "normalized_sha256": "00cbf649913d0edf2804d9c730cf5ea94535add5c2d0544a42413c0b0b19657c",
+  "normalized_chars": 5000
+}

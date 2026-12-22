@@ -1,0 +1,141 @@
+[
+  {
+    "op": "note",
+    "id": "s0001aa",
+    "note": "the source has no title; the text begins directly"
+  },
+  {
+    "op": "note",
+    "id": "s0027b",
+    "note": "five-line verse, kept as one stanza"
+  },
+  {
+    "op": "note",
+    "id": "s0040ab",
+    "note": "the shad after ཐལ་འགྱུར་བ separates the subject from its statement; kept together"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0001b",
+      "s0002"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0007b",
+      "s0008a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0008b",
+      "s0009"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010",
+      "s0011",
+      "s0012"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0015",
+      "s0016aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0017b",
+      "s0018a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0018b",
+      "s0019"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0025b",
+      "s0026aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0027b",
+      "s0028",
+      "s0029aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0029b",
+      "s0030a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0030b",
+      "s0031a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0032b",
+      "s0033",
+      "s0034a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0034b",
+      "s0035"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0036",
+      "s0037",
+      "s0038"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0039",
+      "s0040aaa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0042b",
+      "s0043",
+      "s0044aa"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0044b",
+      "s0045aa"
+    ]
+  }
+]

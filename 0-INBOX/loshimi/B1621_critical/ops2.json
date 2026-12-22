@@ -1,0 +1,55 @@
+[
+  {
+    "op": "note",
+    "id": "s0006",
+    "note": "numerals such as ༤༢ here and ༦༣, ༣༦ at the end of the lists are unexplained (page or note numbers?)"
+  },
+  {
+    "op": "note",
+    "id": "s0010aa",
+    "note": "list of titles divided between items into groups; the same is done in the other long lists"
+  },
+  {
+    "op": "note",
+    "id": "s0021",
+    "note": "a shad seems to be missing between two titles (…དོན་ཁྲིད་ / དེའི་གསོལ་འདེབས…)"
+  },
+  {
+    "op": "note",
+    "id": "s0025a",
+    "note": "the numeral ༣༩ stands between two titles, where a shad is expected"
+  },
+  {
+    "op": "note",
+    "id": "s0027",
+    "note": "the signs ༷ mark the syllables of the author's name (Jamyang Khyentse Wangpo) in this verse"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0007",
+      "s0008"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0022b",
+      "s0023"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0025b",
+      "s0026"
+    ]
+  }
+]

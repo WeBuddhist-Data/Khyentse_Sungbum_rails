@@ -1,0 +1,54 @@
+[
+  {
+    "op": "note",
+    "id": "s0001",
+    "note": "the text opens with ཡང་གོང་དུ་དྲངས་པའི (\"again, from the … quoted above\"): it seems to be an extract"
+  },
+  {
+    "op": "note",
+    "id": "s0030b",
+    "note": "an explanatory note after the end of the quotation"
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0007b",
+      "s0008a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0010b",
+      "s0011"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0017b",
+      "s0018"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0024b",
+      "s0025a"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0026",
+      "s0027"
+    ]
+  },
+  {
+    "op": "merge",
+    "ids": [
+      "s0029",
+      "s0030a"
+    ]
+  }
+]
