@@ -146,9 +146,12 @@ CLOSING_RE = re.compile(r"སརྦ|མངྒ|མང་ག་ལཾ|ཤུ་བ
 COLOPHON_START_RE = re.compile(r"^(?:ཅེས|ཞེས)[་༌](?:པའང|པ་འདི|བྱ་བ་འདི|པ་འདིའང|པ་ཡང|བགྱི་བ་འདི)")
 COLOPHON_MARK_RE = re.compile(r"(?:གྱིས|ཀྱིས|གིས|ཡིས)་སྦྱར་བ|མིང་པས་སོ$|བཀོད་པའོ$|བྲིས་པའོ$|སྦྱར་བའོ$")
 RUBRIC_START_RE = re.compile(r"^(?:ཞེས|ཅེས)[་༌]|^ཤེས[་༌](?!བཞིན|རབ|པ|བྱ|ཀྱི|ནས)")
-# A bare closing formula: it does not end a step, it opens the next segment.
+# A bare closing formula ("ཞེས་སོ།", "ཞེས་གསུངས་སོ།"): it only closes the quotation, so
+# it stays in the segment of the words it closes (SKILL.md rule 16). A ཞེས་… unit that
+# says anything more is a rubric or a new statement (§4.3).
 QUOTE_CLOSE_RE = re.compile(r"^(?:ཞེས|ཅེས)་(?:སོ|པའོ|བྱ་བའོ|གསུངས་སོ|བཤད་དོ|གསུངས་པས་སོ|"
-                            r"པ་ལ་སོགས་པ་གསུངས་སོ|སོགས་གསུངས་སོ|འབྱུང་ངོ|བྱུང་ངོ)$")
+                            r"གསུངས|གསུངས་པའོ|གསུངས་པའི་ཕྱིར|གསུངས་པའི་ཕྱིར་རོ|བཤད་པའོ|"
+                            r"པ་ལ་སོགས་པ་གསུངས་སོ|སོགས་གསུངས་སོ|འབྱུང་ངོ|བྱུང་ངོ)[་༌]?$")
 OBJECTION_END_RE = re.compile(r"(?:ཅེ་ན|ཞེ་ན|སྙམ་ན|ཞེ་ན་ཡང|ཅེ་ན་ཡང)$")
 QUOTE_OPEN_END_RE = re.compile(r"(?:ལས|ལས་ཀྱང|གསུངས|ན་རེ|ལས་གསུངས་པ)$")
 ABBREV_RE = re.compile(r"…|\.\.\.|(?:སོགས|ནས|ཞེས་པས|བར)$")
@@ -400,6 +403,12 @@ def draft_segments(text: str, genre: str) -> list[dict]:
                 cur.notes.append(note)
             flush()
             i = end
+            # Rule 16: a bare closing stays with the stanza it closes, whatever the
+            # genre and however many stanzas come before.
+            if i < n and i not in stanzas and is_bare_closing(units[i]):
+                segs[-1].add(units[i], "quote-close")
+                i += 1
+                continue
             # §5.3: a single-stanza citation keeps its closing ཞེས་གསུངས་སོ། when short.
             if (genre == "commentary" and segs[-1].rule == "citation-intro+stanza"
                     and i not in stanzas and i < n and labels[i] == "rubric"
@@ -460,6 +469,14 @@ def draft_segments(text: str, genre: str) -> list[dict]:
                 k += 1
             flush()
             i = k
+            continue
+
+        if not cur.units and not pending_prefix and segs and is_bare_closing(u) \
+                and not segs[-1].rule.startswith("standalone") and segs[-1].rule != "colophon":
+            # Rule 16: the quoted words ended on a final particle and were already
+            # flushed; their bare closing goes back to them.
+            segs[-1].add(u, "quote-close")
+            i += 1
             continue
 
         if lab == "rubric":
@@ -528,16 +545,22 @@ def draft_segments(text: str, genre: str) -> list[dict]:
     return out
 
 
+def is_bare_closing(unit: str) -> bool:
+    return bool(QUOTE_CLOSE_RE.search(core_of(unit)))
+
+
 def is_closed(seg: Seg, genre: str) -> bool:
     if not seg.units:
         return False
     lab = seg.labels[-1]
     if lab in ("rubric", "abbrev"):
-        # "ཞེས་…བསམ།" closes its step; a bare closing formula ("ཞེས་སོ།") opens
-        # the next segment instead (§4.3, §5.3).
+        # "ཞེས་…བསམ།" closes its step (§4.3). A bare closing formula ("ཞེས་སོ།")
+        # ends the segment of the quotation it closes (rule 16); with nothing
+        # before it (after a mantra or heading) it cannot stand alone.
         u = seg.units[-1]
-        c = core_of(u)
-        return bool(is_final(c, genre)) and not QUOTE_CLOSE_RE.search(c)
+        if is_bare_closing(u):
+            return len(seg.units) > 1
+        return bool(is_final(core_of(u), genre))
     if lab.startswith("final"):
         if lab == "final-te" and count_syllables(seg.text) < 10:
             return False
@@ -744,7 +767,7 @@ def check(source: str, segs: list[dict]) -> tuple[list[str], list[str]]:
         if len(padas) > 6 and len(padas) >= 0.8 * len([c for c in cores if c]):
             warnings.append(f"segment {i}: {len(padas)} verse-like lines: two stanzas joined? (§2.4)")
         for k in range(1, len(cores)):
-            if RUBRIC_START_RE.search(cores[k]) and k - 1 in padas and len(padas) >= 2 \
+            if RUBRIC_START_RE.search(cores[k]) and not is_bare_closing(units[k]) and k - 1 in padas and len(padas) >= 2 \
                     and s.get("rule") != "short-citation":
                 warnings.append(f"segment {i}: a ཞེས / ཅེས rubric follows verse inside one segment (§4.3)")
                 break
@@ -753,6 +776,9 @@ def check(source: str, segs: list[dict]) -> tuple[list[str], list[str]]:
         if not a or not b:
             continue
         la, lb = a[-1], b[0]
+        if is_bare_closing(lb):
+            warnings.append(f"segment {i+1}: starts with a bare closing ({core_of(lb)}): "
+                            f"it belongs to the quotation in segment {i} (rule 16)")
         ca, cb = count_syllables(la), count_syllables(lb)
         if (PADA_MIN <= ca <= PADA_MAX and PADA_MIN <= cb <= PADA_MAX and abs(ca - cb) <= TOL
                 and ends_double_shad(la) and ends_double_shad(lb)

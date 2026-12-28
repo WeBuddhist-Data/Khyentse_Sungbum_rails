@@ -17,7 +17,7 @@ profile: any
 
 # loshimi-prose-segmentation
 
-Produces the segment file a Loshimi translator works from: the whole Tibetan text cut into the stretches a translator renders as one unit of English. The rules are the Annotator Specification v1.0, bundled at [`references/annotator-spec-v1.md`](references/annotator-spec-v1.md). Where this file and the spec disagree, the spec wins.
+Produces the segment file a Loshimi translator works from: the whole Tibetan text cut into the stretches a translator renders as one unit of English. The rules are the Annotator Specification v1.0, bundled at [`references/annotator-spec-v1.md`](references/annotator-spec-v1.md). Where this file and the spec disagree, the spec wins, with one exception: the closing of a citation (rule 16), changed after annotator feedback and awaiting confirmation by the Loshimi translators.
 
 The first step is always normalisation: `normalize_corpus` from [botok-rs](https://github.com/WeBuddhist/botok-rs) cleans the raw corpus text (Unicode, line breaks, folio openings) before anything is segmented. The normalised text is saved and becomes the source of record. Every later step and the deliverable are measured against it, not against the raw file.
 
@@ -147,7 +147,7 @@ The space after a segment's closing shad therefore stays at the end of its line.
 
 8. **One step per segment.** A step usually ends in a verb of doing, thinking or reciting: `…བྱའོ།`, `…བསམ།`, `…བཟླ།`, `…འབུལ།`, `…བསྐྱེད།`.
 9. **An instruction that introduces a recitation ends where the recitation begins.** Its typical endings are `…ནི།`, `…སྟེ།`, `…ལ།`, `…ནས།`. The recitation (stanza or mantra) starts a new segment.
-10. **A rubric after a recitation starts a new segment.** Rubrics begin `ཞེས་…`, `ཅེས་…`, `ཤེས་…` (e.g. `ཞེས་གསོལ་བ་བཏབ་ཅིང་སྐྱབས་ཡུལ་རང་ལ་ཐིམ་པར་བསམ།`). They go with what follows, not with the verse before them.
+10. **A rubric after a recitation starts a new segment.** Rubrics begin `ཞེས་…`, `ཅེས་…`, `ཤེས་…` (e.g. `ཞེས་གསོལ་བ་བཏབ་ཅིང་སྐྱབས་ཡུལ་རང་ལ་ཐིམ་པར་བསམ།`). They go with what follows, not with the verse before them. A bare closing (`ཞེས་སོ།`, `ཞེས་གསུངས་སོ།`) is not a rubric: rule 16 applies to it, in every genre.
 11. **Keep an abbreviated recitation inside its instruction.** When only the opening words are given (`…སོགས་`, `…ནས་…`, `…ཞེས་པས་`), don't split it out: `ཨོཾ་…ཨརྒྷཾ་ནས། ཤབྟ་…སྭཱ་ཧཱ།` stays with its instruction.
 12. **Group a run of very short commands that make up one step** (each 2–6 syllables) into one segment.
 13. **Split a long passage at sentence ends** (`…བྱའོ།`, `…སོ།`, `…ནོ།`) when it runs past about 70 syllables **and** covers more than one step.
@@ -156,7 +156,11 @@ The space after a segment's closing shad therefore stays at the end of its line.
 
 14. Sa bcad headings are their own segments (rule 6).
 15. **One statement per segment:** a definition, a claim with its reason, or an objection and its reply. Most statements end in `…ཏེ།`, `…སོ།`, `…ནོ།`, `…ཕྱིར་རོ།`, `…ཕྱིར།`. An objection (`…ཅེ་ན།`, `…ཞེ་ན།`, `…སྙམ་ན།`) stays with its reply (`འོ་ན་…`, or the answer that follows).
-16. **Citations:** a short citation stays with its introduction and its closing in one segment (`སྡོམ་འབྱུང་ལས། …ཞེས་གསུངས་པས་སོ།`). A citation of more than one stanza is split by stanza: the introduction (`…ལས།`) goes with the first stanza, and the closing `ཞེས་…` starts the next segment (rule 10).
+16. **Citations:** a short citation stays with its introduction and its closing in one segment (`སྡོམ་འབྱུང་ལས། …ཞེས་གསུངས་པས་སོ།`). A citation of more than one stanza is split by stanza: the introduction (`…ལས།`) goes with the first stanza, and **the closing stays with the last stanza**.
+    - *Bare closing:* it only closes the quotation (`ཞེས་སོ།`, `ཞེས་གསུངས་སོ།`, `ཅེས་གསུངས།`, `ཞེས་གསུངས་པའི་ཕྱིར།`). It always stays in the segment of the words it closes, whatever the length of the citation, and is never a segment of its own.
+    - *`ཞེས་…` that carries on:* when it brings a new step, statement or argument, it starts the next segment (rule 10): `ཞེས་པས། དངོས་སྣང་སྣ་ཚོགས་འདི་ཆོས་ཅན།…`.
+    - *No shad before the closing:* it cannot be cut off (rule 3), so it stays with the citation.
+    - *Departure from the spec:* §5.3 of the spec starts a new segment at the closing of a long citation. Annotators found this inconsistent with short citations. Provisional until the Loshimi translators confirm it.
 17. **A text that is only an outline:** one heading per segment, or one group of sibling headings when each is only a few syllables.
 
 ### History, biography and letters (spec §6, *provisional*)
@@ -201,7 +205,7 @@ Paths below are from the vault root. `S=4-SYSTEM/Skills/loshimi-prose-segmentati
    a. **long sentences divided by the script** (`long sentence divided after …`): keep the cut only if each half is a step or statement a translator can render on its own. Otherwise merge back and note "long sentence, no sensible split";
    b. **verse detected by metre**: confirm it is verse and that each segment is exactly one stanza (rule 4). A stanza mis-cut by line count gets merge and split ops;
    c. **headings and outline statements**: each stands alone (rules 6–7). A heading without `ནི / ལ` was flagged for confirmation;
-   d. **rubrics and citations**: the rubric `ཞེས་…` goes with what follows (rule 10). In commentary, the citation rules (16);
+   d. **rubrics and citations**: the rubric `ཞེས་…` goes with what follows (rule 10), but a bare closing (`ཞེས་སོ།`) stays with the quotation it closes, in every genre (rule 16);
    e. **short commands** grouped by the script (rule 12): confirm they form one step;
    f. **anything ambiguous or corrupt** gets a note (rule 22).
 7. **Write `0-INBOX/loshimi/<text-id>/ops.json`** with every merge, split and note from step 6.
@@ -214,7 +218,7 @@ Paths below are from the vault root. `S=4-SYSTEM/Skills/loshimi-prose-segmentati
    ```
    python3 $S check <norm> 0-INBOX/loshimi/<text-id>/edited.json --report 0-INBOX/loshimi/<text-id>/final-report.md
    ```
-   Zero errors are required. Resolve each warning (heading glued to text, possible split stanza, stanza joined, rubric after verse, over 70 syllables) with an op or a note, or confirm it as correct.
+   Zero errors are required. Resolve each warning (heading glued to text, possible split stanza, stanza joined, rubric after verse, bare closing cut off from its quotation, over 70 syllables) with an op or a note, or confirm it as correct.
 10. **Finalize.** This writes `segments.json` and `segments.md` (the segmented markdown, two line breaks between segments, spaces at segment edges kept) in the same folder. `--md <path>` writes the markdown elsewhere.
    ```
    python3 $S finalize <norm> 0-INBOX/loshimi/<text-id>/edited.json 0-INBOX/loshimi/<text-id>/segments.json
@@ -254,6 +258,7 @@ Paths below are from the vault root. `S=4-SYSTEM/Skills/loshimi-prose-segmentati
 - [ ] `segments.md` written by `finalize` (never by hand): one segment per paragraph, separated by two line breaks, leading and trailing spaces not trimmed, same count and order as `segments.json`
 - [ ] Every title, homage, outline statement, heading, standalone mantra, colophon and closing is its own segment
 - [ ] No stanza is split across segments and no two stanzas share one
+- [ ] No segment starts with a bare closing (`ཞེས་སོ།`, `ཞེས་གསུངས་སོ།`) cut off from its quotation (rule 16)
 - [ ] Every ambiguous cut and every corrupt passage carries a note
 - [ ] The raw source file is unchanged (nothing written outside `0-INBOX/loshimi/<text-id>/`)
 - [ ] Summary reported to the human: counts, §1 statistics, notes, judgment calls on provisional rules
